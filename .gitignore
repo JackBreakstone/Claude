@@ -1,3 +1,7 @@
 # Временные файлы Office и macOS
 ~$*
 .DS_Store
+
+# Сырые данные прогонов (большие, остаются локально) и кэш Python
+news-agent/output/runs/raw_*/
+__pycache__/
