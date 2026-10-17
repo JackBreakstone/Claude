@@ -15,11 +15,18 @@ def one(u):
     except Exception as e:
         return {'url': u, 'error': str(e)[:100]}
     title = meta(x, ['og:title', 'headline']) or ''
-    pub = meta(x, ['datePublished', 'article:published_time', 'published_time'])
-    mod = meta(x, ['dateModified', 'article:modified_time'])
+    pub = meta(x, ['datePublished', 'article:published_time', 'published_time', 'og:published_time', 'DC.date', 'dcterms.date', 'date', 'pubdate', 'publish-date'])
+    if not pub:
+        m = re.search(r'<time[^>]+datetime="([^"]+)"', x)
+        pub = m.group(1) if m else None
+    mod = meta(x, ['dateModified', 'article:modified_time', 'og:updated_time'])
     body = re.sub(r'(?s)<script.*?</script>|<style.*?</style>', ' ', x)
     paras = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>', body, re.S)]
     paras = [p for p in paras if len(p) > 30]
+    if len(paras) < 2:  # сайты без <p> (РИА и др.): текстовые блоки div
+        blocks = re.findall(r'(?s)<div[^>]+class="[^"]*(?:article__text|article-text|text)[^"]*"[^>]*>(.*?)</div>', body) or re.split(r'(?i)<br\s*/?>|</div>', body)
+        paras = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', b))).strip() for b in blocks]
+        paras = [p for p in paras if len(p) > 60]
     d = {'url': u, 'title': html.unescape(title), 'published': pub, 'modified': mod, 'paras': paras, 'file': fn}
     json.dump(d, open(fn, 'w'), ensure_ascii=False, indent=1)
     return {k: d[k] for k in ('url', 'title', 'published', 'modified')} | {'n': len(paras), 'file': fn}
