@@ -1,0 +1,62 @@
+{"file": "st15.wav", "model": "medium", "language": "de", "language_probability": 1, "duration_sec": 336, "processing_sec": 249}
+
+[00:01] Guten Morgen meine Damen und Herren. Ich denke in diesen Tagen darüber nach, dass ich vor gut 30 Jahren meine politische Arbeit hier in Brüssel begonnen habe.
+[00:13] In der bis heute andauernden Überzeugung, dass die Europäische Union die Antwort auf die wichtigsten Fragen unserer Zeit ist.
+[00:21] Und sie ist heute noch wichtiger geworden, als sie vielleicht vor gut 30 Jahren war.
+[00:26] Insofern bin ich seitdem ich im Amt bin als Bundeskanzler darum bemüht, diese Europäische Union zusammenzuhalten und alles zu tun, damit Europa handlungsfähig bleibt und souverän wird.
+[00:39] Und dies will ich vorwegschicken, weil ich es im Augenblick sehr kritisch sehe.
+[00:44] Wir sind in sehr, sehr schwierigen Verhandlungen über die zukünftigen Finanzen der Europäischen Union.
+[00:51] Ich bedanke mich bei der irischen Ratspräsidentschaft für den Vorschlag, der in die richtige Richtung geht, der aber noch längst nicht da ist, wo wir sein müssen.
+[00:59] Wir müssen das gemeinsame Budget gegenüber den Vorschlägen der Kommission deutlich reduzieren.
+[01:04] Das kann sich kein Mitgliedsland in der Europäischen Union leisten, in diesem Umfang Beiträge in die Europäische Union zu zahlen.
+[01:11] Nur zur Erinnerung, der gegenwärtige Vorschlag liegt bei 50 Prozent über dem, was wir im laufenden mittelfristigen Finanzrahmen finanzieren.
+[01:19] Insofern stehen wir vor sehr, sehr schwierigen Verhandlungen.
+[01:22] Ich rechne auch nicht damit, dass wir an diesem Wochenende, in diesen Tagen zu einem Ergebnis kommen.
+[01:27] Gleichwohl ist es wichtig, dass wir noch einmal über die Prioritäten sprechen, die wir setzen wollen.
+[01:31] Die Prioritäten sind aus meiner Sicht Wettbewerbsfähigkeit und Verteidigung.
+[01:34] Da machen wir Fortschritte, allerdings auch die nicht so, wie ich sie eigentlich erwartet habe zu Beginn des Jahres.
+[01:40] Wir haben zu Beginn des Jahres eine gute Tagung der Staats- und Regierungschefs in Altenbiesen gehabt.
+[01:47] Einen ganzen Tag, wo wir uns mit Wettbewerbsfähigkeit und Binnenmarkt beschäftigt haben.
+[01:52] Wir hatten Mario Draghi und Enrico Letta zu Gast, die uns beide sehr nachdrücklich gesagt haben, ihr müsst mehr tun.
+[01:58] Das haben wir uns auch vorgenommen, aber wir sind weit hinter dem Zeitplan, den wir uns im Frühjahr des Jahres selbst gegeben haben.
+[02:04] Und insofern stehen für mich das Thema weniger Bürokratie in Europa und die Finanzen der Europäischen Union in einem sehr engen Zusammenhang miteinander.
+[02:14] Wenn wir es nicht schaffen, die überbordende Bürokratie in Europa deutlich zurückzunehmen, dann macht es auch relativ wenig Sinn, über Geld zu reden.
+[02:25] Und insofern stehen diese beiden Themen in einem engen Zusammenhang miteinander.
+[02:28] Ich hoffe, dass wir heute und morgen darüber intensiv diskutieren, sehr konstruktiv.
+[02:33] Ich möchte, dass wir ein Ergebnis haben.
+[02:35] Ich würde mir wünschen, dass wir auch noch bis zum Ende des Jahres mit dem mittelfristigen Finanzrahmen zu einem Ergebnis kommen,
+[02:41] obwohl die Vorstellungen innerhalb der Europäischen Union heute sehr weit auseinanderliegen.
+[02:46] Also wir stehen vor schwierigen Verhandlungen, aber ich gehe in diese Verhandlungen mit dem festen Willen, sie zu einem guten Ergebnis zu bringen.
+[02:53] Denn noch einmal, Europa muss handlungsfähig bleiben und souverän werden.
+[02:57] Und das ist die Aufgabe, die wir im Augenblick zu meinem Empfinden, nach meinem Empfinden nicht ausreichend genug erfüllen.
+[03:03] Nicht alle zusammen.
+[03:06] Herr Bundeskanzler, wie heftig werden die Diskussionen heute zum MFF? Wie stark gehen Sie da auf Reitfläche?
+[03:11] Naja, wir haben eine Reihe von Kolleginnen und Kollegen, die mit mir zusammen einen Vorschlag gemacht haben,
+[03:17] wie weit wir auch die Zahlen reduzieren wollen.
+[03:20] Wir brauchen Einstimmigkeit im Rat und von dieser Einstimmigkeit sind wir weit entfernt.
+[03:25] Es gibt eine Reihe von Kolleginnen und Kollegen, die mehr Mittel haben wollen.
+[03:29] Das sehe ich dezidiert nicht.
+[03:31] Insbesondere nicht für das ganze Thema Kohäsion und Agrarpolitik.
+[03:36] Aber wir müssen diese Diskussionen jetzt führen. Es nützt alles nichts.
+[03:40] Wir brauchen einen gemeinsamen mittelfristigen Finanzrahmen ab 2028.
+[03:44] Und den sollten wir möglichst bald auch miteinander verabschieden.
+[03:47] Herr Bundeskanzler, was halten Sie von der Idee, in die EU eingefrorene russische Vermögenswerte unter US-Kontrolle zu bringen, um dadurch Schwung in Frieden zu halten?
+[03:56] Also das sind Assets, die in Europa eingefroren sind und die sollten auch in Europa eingefroren bleiben.
+[04:02] Das ist unsere Angelegenheit und darüber entscheiden wir.
+[04:05] Wie groß ist denn Ihre Sorge, sich beim MFF nicht bis zum Ende des Jahres oder vor den nächsten wichtigen Wahlen im nächsten Jahr einigen zu können?
+[04:12] Was würde das politisch bedeuten, wenn man da scheitert?
+[04:15] Also wir liegen drei Monate vor dem Ende des Jahres oder zweieinhalb Monate vor dem Ende des Jahres sehr weit auseinander.
+[04:22] Das heißt nicht, dass wir nicht im November und im Dezember dann zu Lösungen kommen können.
+[04:26] Aber wir sollten für die Ratssitzung im Dezember ein paar Oberhemden mehr einpacken als üblicherweise.
+[04:34] Chancellor Volodymyr Zelensky hat gerade gesagt, dass er die Angelegenheiten der russischen Vermögenswerte unter US-Kontrolle erheben wird.
+[04:42] Auch über die aktuellsten Updaten.
+[04:44] Glauben Sie, dass das die richtige Situation ist?
+[04:47] Volodymyr Zelensky wird morgen bei uns sein.
+[04:51] Ich war ja am vorletzten Sonntag in Kiev und habe die Situation dort gesehen.
+[04:55] Wir sehen eine immer rücksichtsloser werdende Angriffswelle aus Russland gegen die Ukraine.
+[05:02] Ich habe heute Morgen in verschiedenen kleineren Treffen dafür plädiert, dass wir alles tun, um der Ukraine auch über den Winter zu helfen, auch im nächsten Jahr zu helfen.
+[05:12] Wir werden hier auch noch einmal die Mittel aufstocken müssen, um der Ukraine wirklich dauerhaft zu helfen.
+[05:17] Und es bleibt bei meiner festen Überzeugung, dass wir nicht nur die territoriale Integrität der Ukraine verteidigen,
+[05:23] sondern wir verteidigen die politische Ordnung Europas, die von Russland hier wirklich in jeder Hinsicht unter Druck gesetzt wird.
+[05:29] Und deswegen wollen wir der Ukraine weiter helfen.
+[05:32] Und ich freue mich, dass Zelensky morgen auch bei uns sein wird.
