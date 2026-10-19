@@ -42,14 +42,17 @@ def parse_feed(x):
     return items
 
 def links(base, x):
+    # href в двойных, одинарных кавычках и без кавычек (так пишут EEAS, Минобороны Болгарии и др.)
     res, seen = [], set()
     host = urllib.parse.urlparse(base).netloc.replace('www.', '')
-    for href, txt in re.findall(r'(?s)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', x):
+    for a, b, c, txt in re.findall(r'''(?s)<a\b[^>]*?\bhref\s*=\s*(?:"([^"#]*)"|'([^'#]*)'|([^\s>"'#]+))[^>]*>(.*?)</a>''', x):
+        href = a or b or c
+        if not href: continue
         u = urllib.parse.urljoin(base, html.unescape(href))
         p = urllib.parse.urlparse(u)
         if p.scheme not in ('http', 'https') or host not in p.netloc: continue
         t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', txt))).strip()
-        if len(t) < 25 or u in seen or p.path.count('/') < 2: continue
+        if len(t) < 25 or u in seen or len(p.path.strip('/')) < 3: continue
         seen.add(u); res.append({'url': u, 'title': t[:200]})
     return res
 
@@ -106,7 +109,7 @@ with concurrent.futures.ThreadPoolExecutor(12) as ex:
     res = list(ex.map(one, S))
 
 # Сайты, закрытые для простого запроса (403, обрыв), открываем настоящим браузером, как в пилотах.
-fail = [r for r in res if str(r.get('status')).startswith('ERR')]
+fail = [r for r in res if str(r.get('status')).startswith('ERR') or not (r.get('items') or r.get('links'))]  # закрыт или страница собирается скриптом
 if fail:
     bdir = f'{out}/browser'; os.makedirs(bdir, exist_ok=True)
     js = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'browser_fetch.js')
@@ -117,7 +120,7 @@ if fail:
         if os.path.exists(f) and os.path.getsize(f) > 2000:
             x = open(f).read()
             open(f"{out}/pages/{r['n']}.html", 'w').write(x)
-            r['status_first'] = r['status']; r['status'] = 'browser'
+            r['status_first'] = r.get('status'); r['status'] = 'browser'
             from_html(r, x)
 json.dump(res, open(f'{out}/web_index.json', 'w'), ensure_ascii=False, indent=0)
 for r in res:
