@@ -28,6 +28,7 @@ def one(u, x=None):
         blocks = re.findall(r'(?s)<div[^>]+class="[^"]*(?:article__text|article-text|text)[^"]*"[^>]*>(.*?)</div>', body) or re.split(r'(?i)<br\s*/?>|</div>', body)
         paras = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', b))).strip() for b in blocks]
         paras = [p for p in paras if len(p) > 60]
+    paras = [re.sub('[\u200b\u200c\u200d\u2060\ufeff]', '', p) for p in paras]  # невидимые символы (так метит тексты Reuters)
     d = {'url': u, 'title': html.unescape(title), 'published': pub, 'modified': mod, 'paras': paras, 'file': fn}
     json.dump(d, open(fn, 'w'), ensure_ascii=False, indent=1)
     return {k: d[k] for k in ('url', 'title', 'published', 'modified')} | {'n': len(paras), 'file': fn}
