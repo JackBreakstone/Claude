@@ -1,0 +1,46 @@
+# Отбор кандидатов из web_index.json (+ страниц, снятых браузером) для полного чтения.
+# RSS: берём записи с временем в [from, to] (from — с запасом для «ситуации целиком»).
+# Страницы без RSS: ссылки из ленты; у официальных сайтов — первые N, у СМИ — только совпавшие с ключевыми словами.
+# Запуск: python3 pick_candidates.py raw_dir FROM_ISO TO_ISO > candidates.jsonl
+import sys, os, re, json, html, urllib.parse
+sys.path.insert(0, os.path.dirname(__file__))
+raw, t0, t1 = sys.argv[1], sys.argv[2], sys.argv[3]
+
+KW = re.compile(r'ukrain|україн|украин|ucrain|ukrajin|ουκραν|украјин|украин|ukrayna|ukrán|oekra|ucraïn|ukraïn|úkraín|ukrai|kyiv|kiev|київ|киев|kijev|kijów|kyjev|'
+                r'zelensk|зеленськ|зеленск|selensk|zełensk|zelenski|putin|путин|путін|πούτιν|russ|росі|росси|русиј|rosj|rosji|rusi|rusk|rusya|venäj|venemaa|krievij|ρωσ|orosz|'
+                r'rusland|ryssl|kreml|кремл|nato|нато|otan|sanction|sankc|sanzion|санкц|ceasefire|waffenstill|cessez|tregua|перемир|peace|frieden|paix|pace |мир |'
+                r'drone|дрон|sybiha|сибіг|korecki|корецьк|budanov|буданов', re.I)
+
+def load(f):
+    try: return json.load(open(f))
+    except Exception: return None
+
+S = {s['n']: s for s in json.load(open(f'{raw}/sources.json'))}
+idx = load(f'{raw}/web/web_index.json')
+from web_sources_lib import links  # noqa
+out = []
+for r in idx:
+    s = S[r['n']]
+    official = s['type'] != 'СМИ' and s['type'] != 'Информагентство'
+    items = r.get('items') or []
+    timed = [i for i in items if i.get('time')]
+    if timed:
+        for i in timed:
+            if t0 <= i['time'] <= t1:
+                out.append({'n': r['n'], 'url': i['url'], 'title': i['title'], 'time': i['time'], 'desc': i.get('desc', ''), 'via': 'rss',
+                            'kw': bool(KW.search(i['title'] + ' ' + i.get('desc', '')))})
+        continue
+    L = r.get('links') or []
+    br = f'{raw}/web/br/{r["n"]}.html'
+    if os.path.exists(br):
+        x = open(br).read()
+        L2 = links(r['url'], x)
+        if len(L2) > len(L): L = L2
+    if official:
+        pick = L[:25]
+    else:
+        pick = [l for l in L if KW.search(l['title'] + ' ' + urllib.parse.unquote(l['url']))][:60]
+    for l in pick:
+        out.append({'n': r['n'], 'url': l['url'], 'title': l['title'], 'time': None, 'via': 'page', 'kw': bool(KW.search(l['title'] + ' ' + urllib.parse.unquote(l['url'])))})
+for o in out:
+    print(json.dumps(o, ensure_ascii=False))

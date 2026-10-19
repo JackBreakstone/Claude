@@ -1,0 +1,217 @@
+{"file": "a.wav", "model": "medium", "language": "sk", "language_probability": 1, "duration_sec": 795, "processing_sec": 809}
+
+[00:00] Vašené priateľia, pekne vás všetkých pozdravujem už z večerného prešova.
+[00:05] Dobiham dva sluby, ktoré som dal pred dvoma týždňami a ktoré mi zmarila choroba.
+[00:11] Včera som sa po ceste na Slovensku zastavil v Srbsku,
+[00:16] kde som okrem rokovania so Srbským premiérom o najaktuálnejších bilaterálnych a medzinárodných otázkach
+[00:22] podporil Srbsko na jeho suverennej a odvážnej ceste.
+[00:25] Aleksandar Vučić je veľký a medzinárodne uznávaný štátnik.
+[00:30] Je garanciou stabilití nie len v Srbsku, ale v celom regióne,
+[00:34] ktorý zvykne byť často nervózný a nepokojný.
+[00:38] Na obrovskom mítingu v Novom sade vo vovodine som mal možnosť
+[00:42] pred desiatkami tisíc ľudí poďakovať srbským priateľom
+[00:46] za starostlivosť o našich slovenských rodákov,
+[00:49] ako aj za finančný dar na výstavbu slovenského doma.
+[00:51] Do prešova som prišiel, aby som splnil aj druhý slub
+[00:55] a to, že opetovne navštevím Dúklu
+[00:58] a potichu súkromne si spomeniem na obete jednej z najkrvavejších
+[01:02] vojenských operácií v druhej svetovej vojne.
+[01:06] V oktoberi 1944 bolo viac menej isté,
+[01:10] že nemecké fašistické dobrodružstvo končí.
+[01:13] Napriek tomu, Karpacko-Dúklianská vojenská operácia bola naliehavá,
+[01:17] pretože okrem mieru chceli Červená armáda
+[01:21] a prvý Československý armádny zbor,
+[01:24] vedený ľudíkom slobodom pomôcť slovenskému národnému postaniu.
+[01:28] Priznám sa, že vhodnejšie som si náštevu Dúkli nevedel naplánovať,
+[01:34] pretože včera sme mali v Bruselii veľmi zvláštnu diskusiu o vojne na Ukrajine.
+[01:39] Ako keby som pri pohľade na pamätnik na Dúkle
+[01:43] potreboval ubezpečenie, že nie som divný,
+[01:45] nie som čudný a kuprednosňujem mier a diplomatické rokovania pred zabíjaní.
+[01:52] Nikdy nevinášam z Bruselské kuchyne,
+[01:55] ale povčerajšku mi zostala v ústách poriadne trpká príchuť.
+[02:00] Môžem však povedať, s čím som vystúpil ja.
+[02:03] Namietal som, že v diskusí o Ukrajine nikto nehovoril o miery,
+[02:08] že neexistuje žiadna európska mierova iniciatíva,
+[02:10] že nehadáme cesty, ako dostať ruského a ukrajinského prezidenta za rokovacistvo.
+[02:17] Jediné čo robíme je to,
+[02:19] že ako najatý platíme celý účet vojny
+[02:22] a nevidíme ľudský rozmer vzájomného zabíjania sa Rusov a Ukrajíncov.
+[02:27] Zabíjania úplne zbytočného a nezmyselného,
+[02:30] pretože dnes je už úplne evidentné, že táto vojna nemá vojenské riešenie.
+[02:35] Často sa v diskusiách s relevantnými partnermi snažím otvárať otázku
+[02:40] počtu obetí tohto vojenského konfliktu.
+[02:43] Prvi sa verejne ozval polsky premiér Donald Tusk a uviedol,
+[02:47] že mesačne môže byť na ukrajinskej strane zabitých a zranených okolo 27 000 vojakov.
+[02:53] Zdá sa, že môžeme skutočne pripustiť,
+[02:57] že na oby dvoch stranách dohromady sa počet zabitých a zranených vojakov
+[03:02] môže blížiť k 2 miliónom.
+[03:05] A my v Európskej úni krčíme plecami a ďalej podkurujeme.
+[03:08] Veď, netečie náša krv.
+[03:11] Európska únia dala doteraz Ukrajine na vojnu už do 400 miliard eur.
+[03:16] Prosím, nie miliónov, miliard eur.
+[03:19] Naposledy to bola nedávno schválena vojenská pôždička pre Ukrajinu
+[03:24] vo výške 90 miliard eur.
+[03:26] A však povčerajšku je zrejme, že nestačí.
+[03:29] Pretože na rok 27 sa má pripraviť pre Ukrajinu
+[03:32] ďalšia vojenská pôždička tentokrát 70 miliard eur.
+[03:35] Aby nedošlo k nedorozumenia, včera som veľmi jasne vyhlásil
+[03:40] a pridal sa ku mne aj maďarsky premiér,
+[03:43] že podobne ako sme sa nezúčastnili na 90 miliardovej pôždičke,
+[03:48] rovnako mienime postupovať aj pri tej 70 miliardovej.
+[03:52] Nebudem však brániť, ani nemôžem iným,
+[03:55] ak sa rozhodnú pokračovať o financovaní
+[03:58] Ukrajinskej armády a Ukrajiny ako štátu.
+[04:01] U mňa osobne je hlavnou prekážkou samotné financovanie vojny,
+[04:05] ktoré nevede k mieru, ale len k nezmyselnému zabíjaňu.
+[04:09] Tí, či sú ochotni financovať ukrajinske vojenské potreby,
+[04:13] nech už majú na to akékoľvek dôvody.
+[04:16] O nenávistí k Rusku až po podporu z broniárskeho priemyslu?
+[04:20] By si však mohli postaviť otázku,
+[04:22] či všetky tie stovky miliard eur v podstate darovaných Ukrajine,
+[04:26] pretože táto krajina nesplati žiadny úver,
+[04:29] končia tam, kde končiť majú.
+[04:31] Alebo či značná čas týchto darov nekončí v ukrajinskej korupčnej sieti,
+[04:36] o ktorej píšu už aj ukrajinske médiá.
+[04:39] Čo, ide už čo povedať?
+[04:41] To, ako keď Deníksme píše,
+[04:43] že finančné podvody rodiny Šimečkovej sú vážny problém.
+[04:46] Pri ochrane, ktorú Deníksme poskytuje Šimečkovcom,
+[04:49] je to skoro ako hortiel politické smrti.
+[04:52] V dánom okamiu sa zdá,
+[04:54] že korupcia na Ukrajine teraz príliš nikogo netrápi.
+[04:57] Každý pokus hovoriť o nej je odbíjany tvrdiením,
+[05:01] politicky nekorektné hovoriť za zanej situácii o korupcii.
+[05:05] Aj taká je realita v Európskej úni.
+[05:08] V Srbsku sa vymýšľajú politické prekážky pri vstupe do únie.
+[05:12] Ukrajine sa odpušťajú pre šlapi,
+[05:15] za iných okolností prakticky znemožňujúce prístupový proces do Európskej únie.
+[05:21] Vážne priateľia, pozícia mojej vlády je jasná.
+[05:24] Žiadnym spôsobom nemienime vojensky podporovať
+[05:28] ani jednu z bojujúcich strán.
+[05:31] A nemieníme im robiť ani žiadne ústupky.
+[05:34] Na strane druhej si želáme mať s Ukrajinou a Ruskom otvorený diávok.
+[05:38] Preto pracujeme na spoločnom rokovaní našej a ukraińské vlády Lvove
+[05:42] a na zasadnutí Slovensko-Ruskej komisie pre hospodársko spoluprácu.
+[05:47] A budeme stále pretlačať mier a potrebu mierových rokovaní
+[05:51] a odmietame účasť slovenských vojakov
+[05:54] na akomkoľvek nezodpovednom vojenskom dobrodružstve.
+[05:57] Nikto nás za tejto rovnovláhy nevyvedie.
+[06:01] Nebudem počúvať lekcie o tom,
+[06:04] ako nákupom Ruské Eropy či plynu platíme Rusku vojnu na Ukrajine,
+[06:07] keď mnohé západné krajiny Európskej únie
+[06:10] vo veľkom nakupujú z Ruska skvapalnený plyn.
+[06:14] O moráke a upadku v Európskej únii sličí aj to
+[06:17] a teraz dobre počúvajte, že so sankčních zoznamov
+[06:20] bola vyškrtnutá ruská luxusná kožušina zo Sobola.
+[06:24] Kožuchy zo Sobola môžu stať aj 100 000 eur
+[06:27] a luxusné kožušinistva v Európskej únii si vybavili,
+[06:32] že sobolie kožušiny sa môžu ďalej dovážať z Ruska,
+[06:36] pretože iných zdroj neexistuje a mnohí europania si život
+[06:40] bez sobolieho kožucha nevedia predstaviť.
+[06:43] Zajtra v nedeľu bude opäť maratón politických relácií.
+[06:47] Po tom, čo som sa jasne vyjadril, oprávne neočakávam,
+[06:50] že moderátory postavia opozičným predstaviteľom otázku,
+[06:53] či súhlasia s účasťou Slovenska
+[06:56] na ďalšej 70-miliardovej vojno je poždičké Ukrajine.
+[07:00] Nech verenos vidí, kto je na Slovensku za mier a kto za vojnu.
+[07:05] Lehko je vajatať bez odpovednosti z opozičných hlavíc.
+[07:09] Nech sa ukážu pri odpovedí na relevantnú otázku.
+[07:13] Takto jisto dopadol aj schválený rozpočet na rok 1927.
+[07:16] Opozícia bez toho, aby predstavila akúkoľvek alternatívu,
+[07:20] kričala a obyňovala 2 týžde.
+[07:23] Po schválení rozpočtu v stredu úplne sklapla
+[07:26] a rozpočet ako téma pre nich už neexistuje.
+[07:29] Nečudujem sa, pretože rozpočnom sme nikomu neublížili.
+[07:33] Naopak, mnohým sme pomohli.
+[07:35] Je to rozpočet pre Slovensko a ľudí v ťažkých časoch.
+[07:38] Rozpočet dávajúci vláde možnosti reagovať na mnohé krízy,
+[07:42] ako napríklad vysoké ceny pohodných môd.
+[07:44] Keby sme nemali rozpočet alebo by bol vyrovnaný,
+[07:47] ako si to žela opozícia,
+[07:49] nemali by sme napríklad ani na výrazné zníženie
+[07:51] cestovného vo vlákoch a autobusoch,
+[07:54] ktoré sa stretlo s veľkým úspechom.
+[07:56] Je to rozpočet, ktorý cez podporu výstavby viacerých projektov
+[08:00] a udržanie sociálneho štandardu motivuje domácu spotrebu
+[08:04] ako hlavný motor hospodárskeho rastu.
+[08:07] V Ruseli som hovoril, súkromne s viacerými premiérmi a prezidentmi.
+[08:12] Zdá sa, že sme prvá krajina v únii,
+[08:14] ktorá dokázala v náročných krízových časoch
+[08:17] schváliť rozpočet parlamente.
+[08:18] Ak by boli média v nedeľu objektívne,
+[08:21] postavili by predstaviteľov opozície aj druhú vážnu otázku.
+[08:25] Ako je možné, že po také kritike vládneho nábru rozpočtu,
+[08:29] lepšie povedané po takom cirkuse,
+[08:31] aký opozícia predviedla počas dvoch týždňov,
+[08:35] predstaviteľi a opozície pri rozpočte vôbec nehlasovali?
+[08:39] Ako má boliť rozumieť, že dva týždne jačšia ako Viktorka na splave
+[08:43] a potom proti rozpočtu nehlasujú?
+[08:44] Pripomínam, že na hlasovaní sa zúčastnilo len 78 poslancov.
+[08:49] Za to na druhý deň po schválenie rozpočtu nám opozícia ukázala,
+[08:54] kto sa to chce dostať k moci a ako sa k sebe správajú.
+[08:59] Važení priatelia, veľmi sa teším z fungovania V4 pod našim Slovenským predsedníctvom.
+[09:05] Stretli sme sa pred bruselským samitom a v spolupráci s talianskou premiérkou,
+[09:09] presadili to záverou vážne úlohy pre Európsku komisiu súviselosti
+[09:14] s vysokými cenami elektriny.
+[09:17] V Európskej únii neexistuje žiadny jednotný trv s elektrínou.
+[09:21] Sú obrovské rozdiely v cene za 1 megawatt.
+[09:24] Cena elektriny pre Slovensko je určovana parametrami,
+[09:28] s ktorými nič nemáme a za ktoré nezadpovedáme.
+[09:31] V Európskej únii je z tohto nášho z pravdýho boja veľká nervosita,
+[09:35] pretože solidarita sa v únii nosí len vtedy, keď jeho je veľkým a silným.
+[09:41] Na energetickú bezpečnosť Slovenska odpovedáme najspravnejším spôsobom.
+[09:46] V pondeľok slávnosti prifázujeme štvrtý blok atomovej elektrárne mochovci ak v sieti
+[09:52] a počnúť z januárom 27 bude Slovenskou schopnej vývážať
+[09:57] od 400 do 500 megawatt hodiny elektriny.
+[10:00] Ešte potrebujeme dotlačiť komisiu, aby prijala rozhodnutia,
+[10:03] ktoré odstráňa obrovské nespravlivé rozdiely v cene elektriny.
+[10:09] Žiada sa mi povedať, tak sa to robí dopse matere.
+[10:13] V každom prípade ďakujem premiérom České republiky,
+[10:17] Polská a Maďarska za vynikajúco spoluprácu pri presadzovani spoločných záujmov.
+[10:22] Do konca roka mieníme v Ratisavé zorganizovať ešte minimálne jedno stretnutie premiérov V4
+[10:27] za účasti významného hošťa. Ten už je pripravený a dohodnutý.
+[10:31] Už len nedáme hodný termin.
+[10:34] Vážený priateľja smer Slovenska socialná demokracia,
+[10:38] ako najväčšia a najstabilnejšia vládna strana,
+[10:41] urobil v spoluprácii s koaličnými partnermi všetko nutné
+[10:45] pre schopnosť parlamentu príjmať vážne zákony.
+[10:48] Okrem rozpočtu to bude určite ešte zákon o zrušení voľby zo zahraničia poštov,
+[10:53] pretože tento spôsob voľby sa dal ľahko zneužiť.
+[10:56] Cez sobotné voľby do samosprav, na ktoré vás všetkých pozývam,
+[11:01] na dalšie výjazdové rokovanie vlády i pri turčianskych tepliciach.
+[11:05] Náš veľký novembrový snem, ktorý dá recept na víťastvo
+[11:09] smeru Slovenska socialná demokracia v parlamentných voľbách,
+[11:12] sa postupne prebojujeme až do vianoc.
+[11:15] Máme rozpočet. Môžeme sa plne sústrediť na plnenie
+[11:19] zostávajúcich úloch z programového vyhlásenia vlády.
+[11:23] S potešením dodávam, že ak sa pozrieme na plnenie vládneho programu,
+[11:27] a robíme to pravidelne, máme dobre tempo.
+[11:29] V smere, vo vláde a v parlamente sa musíme sústrediť na prácu.
+[11:34] Na prácu. Nesmu nás vyrušovať pokusy základať nové strany.
+[11:39] Takých sme od roku 1999 prežili desiatky.
+[11:42] A už vôbec nás nesmie vyrušovať to, čo predvádza opozícia.
+[11:46] Obdivujem poslancov za vládnu koalíciu.
+[11:50] Ich trpezlivosť a statočnosť ako musia znášať nekonečný prut
+[11:55] urážok a nadávok z radov opozície.
+[11:57] Nakoniec, aj to je na niečo dobre, máme jednu istotu,
+[12:02] že urážky na dálky nenávisť, neschopnosť ponúknuť akúkovek
+[12:07] zmysl plnú alternatívu a odpovedi nie na všetko,
+[12:11] je politickým programom súčasnej opozície.
+[12:14] Vždy som rešpektoval rozhodnutie Voliča.
+[12:17] Ale súčasnú opozíciu pustí k moci len ten,
+[12:21] kto sa chce na sovenskej politike zabavať viac ako na farme
+[12:24] alebo na iných podobných schvostoch slovenských televízií.
+[12:28] To videl voštrotov poslanca Hlínu, ktorý sa preslavil tým,
+[12:32] že zamuroval nejaký obchod a ukradul vlajku slovenskej národnej strany
+[12:37] zo sídla tejto strany vie o čom hovorí.
+[12:40] Naposledne som na vlastnej koži pocítil opozičný program v úvodzolkách
+[12:45] na Európskom výbore v stredu po schválenie rozpočtu
+[12:49] a pred odchodom do Bruselú.
+[12:50] Vždy som bol a budem žentlmen k ženám.
+[12:53] Ale to, čo predvádzali tie tety z opozície,
+[12:56] bolo obrovskou previerkou kam až siáha moja trpezivost
+[13:00] pri prejavoch otvorené nenávisti a neodbornosti.
+[13:03] Na tieto opozičné trhovníčky sa výborne hodí vtip,
+[13:07] že aký rozdiel medzi opozičnom, političkovom a únoscom,
+[13:10] jednoduchý, zúroscom sa dá hovoriť a vyjednávať.
+[13:13] Pekný večer, váždení priatelia.

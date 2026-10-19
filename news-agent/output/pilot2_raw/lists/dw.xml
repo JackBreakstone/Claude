@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:georss="http://www.georss.org/georss" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Deutsche Welle: DW.com Deutsch</title>
+  <link>https://www.dw.com/german/?maca=de-rss-de-all-1119-xml-mrss</link>
+  <description>Deutsche Welle: DW.com Deutsch</description>
+  <language>de</language>
+  <copyright>2026 DW</copyright>
+  <pubDate>Sat, 17 Oct 2026 06:46:42 GMT</pubDate>
+  <lastBuildDate>Sat, 17 Oct 2026 06:46:42 GMT</lastBuildDate>
+  <atom:link href="https://rss.dw.com/xml/rss-de-all?0.7477466385399951=1" rel="self"/>
+  <image>
+   <url>https://rss.dw.com/images/DW-L-RGB_whitebg.png</url>
+   <title>Deutsche Welle: DW.com Deutsch</title>
+   <link>https://www.dw.com/german/?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>News, Analysis and Service from Germany and Europe - in 30 Languages</description>
+   <width>98</width>
+   <height>64</height>
+  </image>
+  <ttl>10</ttl>
+  <item>
+   <guid isPermaLink="false">79676874</guid>
+   <pubDate>Sat, 17 Oct 2026 06:03:00 GMT</pubDate>
+   <title>Wer war Eva Mamlok? Warum ein Berliner Platz künftig ihren Namen trägt</title>
+   <link>https://www.dw.com/de/wer-war-eva-mamlok-warum-ein-berliner-platz-künftig-ihren-namen-trägt/a-79676874?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Schon als Jugendliche leistete sie Widerstand gegen Hitler und hörte damit bis zu ihrem Tod in einem Konzentrationslager nicht auf. Nun wird ein bekannter Park in Berlin nach Eva Mamlok benannt.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/79659727_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79678407</guid>
+   <pubDate>Sat, 17 Oct 2026 05:49:00 GMT</pubDate>
+   <title>Ilhan Omar: US-Demokratin im Visier von Donald Trump</title>
+   <link>https://www.dw.com/de/ilhan-omar-us-demokratin-im-visier-von-donald-trump/a-79678407?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Donald Trump bezeichnet sie als &quot;Abschaum&quot;, als &quot;Nörglerin&quot; und &quot;Kriminelle&quot;: Seit Jahren sieht sich die US-Demokratin Ilhan Omar heftiger Kritik des US-Präsidenten ausgesetzt. Doch warum gerade sie?</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/75686930_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79672893</guid>
+   <pubDate>Fri, 16 Oct 2026 16:55:00 GMT</pubDate>
+   <title>Deutschland und der Kolonialismus: Wo bleibt die Aufarbeitung?</title>
+   <link>https://www.dw.com/de/deutschland-und-der-kolonialismus-wo-bleibt-die-aufarbeitung/a-79672893?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die Opposition erzwingt eine Debatte im Bundestag über Deutschlands Völkermord an den Ovahereo und Nama. Kommt jetzt Bewegung in die Aufarbeitung der Kolonialverbrechen?</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/79673243_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79676193</guid>
+   <pubDate>Fri, 16 Oct 2026 13:08:00 GMT</pubDate>
+   <title>Ukraine-Krieg: Trump sieht Selenskyj als Friedenshindernis</title>
+   <link>https://www.dw.com/de/ukraine-krieg-trump-sieht-selenskyj-als-friedenshindernis/a-79676193?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Donald Trump verschärft seine Kritik an der Ukraine. Der US-Präsident macht deren Angriffe auf russische Ölraffinerien für steigende Energiepreise verantwortlich. Rückendeckung erhält die Ukraine dagegen von der EU.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79636230_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79680554</guid>
+   <pubDate>Fri, 16 Oct 2026 12:52:00 GMT</pubDate>
+   <title>Indien mobilisiert 25.000 Sicherheitskräfte gegen &quot;Kakerlaken&quot;-Proteste</title>
+   <link>https://www.dw.com/de/indien-mobilisiert-25-000-sicherheitskräfte-gegen-kakerlaken-proteste/a-79680554?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die Protestbewegung wirft der Wahlkommission vor, Millionen Menschen das Wahlrecht zu entziehen. Hintergrund ist die umstrittene Überprüfung der Wählerverzeichnisse. Auch die katholische Kirche unterstützt die Proteste.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79680976_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79677729</guid>
+   <pubDate>Fri, 16 Oct 2026 10:39:00 GMT</pubDate>
+   <title>Argentinien: Demonstranten fordern mehr Geld für Unis</title>
+   <link>https://www.dw.com/de/argentinien-demonstranten-fordern-mehr-geld-für-unis/a-79677729?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Bei Studentenprotesten gegen Präsident Javier Mileis Sparkurs kommt es in Argentinien zu Zusammenstößen mit der Polizei. Mindestens 25 Menschen werden festgenommen, mehrere Polizisten verletzt.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79676959_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79676189</guid>
+   <pubDate>Fri, 16 Oct 2026 10:36:00 GMT</pubDate>
+   <title>Veto-Flut gegen EU-Anwärter: Wer blockiert wen - und warum?</title>
+   <link>https://www.dw.com/de/veto-flut-gegen-eu-anwärter-wer-blockiert-wen-und-warum/a-79676189?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Immer häufiger legen einzelne EU-Mitglieder im Beitrittsprozess von Kandidatenländern ihr Veto ein. Oft geht es dabei nicht um die Sache, sondern um eigene Innenpolitik. Die DW erklärt die Fälle - und ihre Hintergründe.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79677727_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79677520</guid>
+   <pubDate>Fri, 16 Oct 2026 10:34:00 GMT</pubDate>
+   <title>UEFA gegen Infantino: Lager belauern sich bei FIFA-Council - Europa sucht nach Gegenkandidat</title>
+   <link>https://www.dw.com/de/uefa-gegen-infantino-lager-belauern-sich-bei-fifa-council-europa-sucht-nach-gegenkandidat/a-79677520?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>FIFA-Präsident Gianni Infantino bittet beim ersten Aufeinandertreffen mit seinen Kritikern aus Europa um Entschuldigung - doch befriedigende Antworten blieben aus. Die UEFA bleibt auf Konfrontationskurs.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79678337_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79677383</guid>
+   <pubDate>Fri, 16 Oct 2026 10:13:00 GMT</pubDate>
+   <title>Drohungen gegen jüdische Studenten in Sachsen-Anhalt</title>
+   <link>https://www.dw.com/de/drohungen-gegen-jüdische-studenten-in-sachsen-anhalt/a-79677383?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Jüdische Studierende versuchten, den hochrangigen AfD-Politiker und Vize-Landtagspräsidenten Tillschneider aus der Synagoge in Halle fernzuhalten. Das hat Folgen für die Studierenden.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79677537_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79668027</guid>
+   <pubDate>Fri, 16 Oct 2026 09:45:00 GMT</pubDate>
+   <title>Warum Starlink für die Ukraine so wichtig ist</title>
+   <link>https://www.dw.com/de/warum-starlink-für-die-ukraine-so-wichtig-ist/a-79668027?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Immer wieder gibt es Sorgen über eine Drosselung oder Abschaltung des Satelliteninternets Starlink in der Ukraine. Wie groß ist die Abhängigkeit des Landes von dem System, und welche Folgen hätten ein Ausfall?</description>
+   <category>Wissenschaft</category>
+   <enclosure url="https://static.dw.com/image/72776270_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79670397</guid>
+   <pubDate>Fri, 16 Oct 2026 08:31:00 GMT</pubDate>
+   <title>Iran: Wenn &quot;Ehre&quot; zum Todesurteil für Frauen wird</title>
+   <link>https://www.dw.com/de/iran-wenn-ehre-zum-todesurteil-für-frauen-wird/a-79670397?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Der brutale Mord an einer jungen Mutter entfacht im Iran erneut die Debatte über den sogenannten Ehrenmord, gesellschaftliche Rechtfertigung von Gewalt gegen Frauen und fehlenden Schutz für Betroffene.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/60685630_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">66427073</guid>
+   <pubDate>Fri, 16 Oct 2026 07:11:00 GMT</pubDate>
+   <title>Was Sie über &quot;hirnfressende&quot; Amöben wissen sollten</title>
+   <link>https://www.dw.com/de/was-sie-über-hirnfressende-amöben-wissen-sollten/a-66427073?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach dem Tod eines Mannes durch einen Parasiten sind in der Urlaubsregion Yucatán in Mexiko sechs Seen gesperrt worden. Solche Infektionen sind zwar selten, verlaufen aber meistens tödlich. So können Sie sich schützen.</description>
+   <category>Wissenschaft</category>
+   <enclosure url="https://static.dw.com/image/66429409_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79676158</guid>
+   <pubDate>Fri, 16 Oct 2026 07:03:00 GMT</pubDate>
+   <title>News kompakt: Mexiko sperrt Seen wegen hirnfressender Amöbe</title>
+   <link>https://www.dw.com/de/news-kompakt-mexiko-sperrt-seen-wegen-hirnfressender-amöbe/a-79676158?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach dem Tod eines Wasserski-Lehrers durch Naegleria fowleri ziehen die Behörden in Mexikos Bundesstaat Yucatán Konsequenzen. Der ukrainische Präsident Selensky ist erneut zu Gast in Brüssel. Der DW-Nachrichtenüberblick.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79676228_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79666944</guid>
+   <pubDate>Fri, 16 Oct 2026 04:07:00 GMT</pubDate>
+   <title>Südostasien: Skandal um Luxusgefängnis</title>
+   <link>https://www.dw.com/de/südostasien-skandal-um-luxusgefängnis/a-79666944?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Luxuriöse Unterkünfte in einem indonesischen Gefängnis haben erneut Bedenken hinsichtlich Vorzugsbehandlung wohlhabender Häftlinge in ganz Südostasien ausgelöst.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79658626_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79668910</guid>
+   <pubDate>Thu, 15 Oct 2026 19:29:00 GMT</pubDate>
+   <title>Russische Angriffe auf Kraftwerke: Was die Ukraine im Winter erwartet</title>
+   <link>https://www.dw.com/de/russische-angriffe-auf-kraftwerke-was-die-ukraine-im-winter-erwartet/a-79668910?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die Städte der Ukraine bereiten sich unter massiven Angriffen Russlands auf die Energieinfrastruktur auf die bevorstehende Heizperiode vor. Welche Probleme drohen den Ukrainern im kommenden Winter?</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79592326_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79674093</guid>
+   <pubDate>Thu, 15 Oct 2026 19:29:00 GMT</pubDate>
+   <title>Koreanische Halbinsel: Aufrüstung im Höchsttempo</title>
+   <link>https://www.dw.com/de/koreanische-halbinsel-aufrüstung-im-höchsttempo/a-79674093?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Sowohl Süd- als auch Nordkorea haben Waffen getestet, die Militärstrategen aufgrund ihrer hohen Geschwindigkeit und Manövrierfähigkeit als besonders bedrohlich einstufen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79667053_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79671388</guid>
+   <pubDate>Thu, 15 Oct 2026 14:59:00 GMT</pubDate>
+   <title>Albanien: Proteste gegen Regierung weiten sich aus</title>
+   <link>https://www.dw.com/de/albanien-proteste-gegen-regierung-weiten-sich-aus/a-79671388?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Studierende, die Scheiben einwerfen - Polizisten, die Tränengas einsetzen: Die Proteste in Albanien nehmen zu und werden auch vermehrt von Gewalt begleitet.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79672132_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">75932968</guid>
+   <pubDate>Thu, 15 Oct 2026 13:04:00 GMT</pubDate>
+   <title>Starlink: Eine Weltraumfirma beeinflusst die Geopolitik</title>
+   <link>https://www.dw.com/de/starlink-eine-weltraumfirma-beeinflusst-die-geopolitik/a-75932968?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Elon Musks Starlink hat sich zu einem wichtigen Kommunikationsmittel in Kriegs- und Krisengebieten entwickelt. In der Ukraine zeigt sich jedoch auch, welche Abhängigkeiten daraus entstehen können. Ein Überblick.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79647469_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79667842</guid>
+   <pubDate>Thu, 15 Oct 2026 13:04:00 GMT</pubDate>
+   <title>Arbeitszeitreform: Wackelt der Acht-Stunden-Tag?</title>
+   <link>https://www.dw.com/de/arbeitszeitreform-wackelt-der-acht-stunden-tag/a-79667842?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Zwölf Stunden am Stück in Deutschland arbeiten? Union und SPD streiten erbittert über die Reform des Arbeitszeitgesetzes. Es geht um Flexibilität, Tarifverträge und den Schutz von Beschäftigten.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/75696752_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79668440</guid>
+   <pubDate>Thu, 15 Oct 2026 11:36:00 GMT</pubDate>
+   <title>Pakistan: Einstürzendes Schuldach erschlägt Kinder</title>
+   <link>https://www.dw.com/de/pakistan-einstürzendes-schuldach-erschlägt-kinder/a-79668440?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Mitten im Unterricht brach das Dach ein: Eine Schule in Peschawar wurde zur tödlichen Falle. Mindestens 34 Menschen kamen ums Leben. Die Zahl der Opfer könnte noch steigen.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79668676_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79666671</guid>
+   <pubDate>Thu, 15 Oct 2026 09:11:00 GMT</pubDate>
+   <title>Nordkorea testet Marschflugkörper</title>
+   <link>https://www.dw.com/de/nordkorea-testet-marschflugkörper/a-79666671?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nordkorea hat erneut Waffensysteme getestet - diesmal auf dem offenen Meer: Eine Machtdemonstration von Staatschef Kim Jong Un, der gleichzeitig engere Beziehungen zu China knüpft.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79664842_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79644743</guid>
+   <pubDate>Thu, 15 Oct 2026 06:10:00 GMT</pubDate>
+   <title>Doris Dörrie und &quot;Frau Winkler&quot;: Sterbehilfe per Roboter?</title>
+   <link>https://www.dw.com/de/doris-dörrie-und-frau-winkler-sterbehilfe-per-roboter/a-79644743?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Während die Welt über die Gefahren Künstlicher Intelligenz diskutiert, lotet die Filmemacherin Doris Dörrie aus, wie humanoide Roboter unseren Umgang mit Alter, Pflege und selbstbestimmtem Sterben verändern könnten.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/79645330_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79662949</guid>
+   <pubDate>Wed, 14 Oct 2026 19:56:00 GMT</pubDate>
+   <title>Eine Welt ohne Hunger rückt in weite Ferne</title>
+   <link>https://www.dw.com/de/eine-welt-ohne-hunger-rückt-in-weite-ferne/a-79662949?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Kriege und Klimakrise betreffen vor allem in Afrika immer mehr Menschen. Die Folgen: Flucht, Vertreibung und Hunger. Zwei aktuelle Berichte liefern Fakten und Empfehlungen an die Weltgemeinschaft.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/78069555_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79661732</guid>
+   <pubDate>Wed, 14 Oct 2026 17:00:00 GMT</pubDate>
+   <title>Kanzler Merz im Bundestag: Gerechtigkeit ist Grundlage der Demokratie</title>
+   <link>https://www.dw.com/de/kanzler-merz-im-bundestag-gerechtigkeit-ist-grundlage-der-demokratie/a-79661732?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Dem Bundeskanzler bläst der Wind von vielen Seiten ins Gesicht. Die neue Überschrift seiner Regierung soll Gerechtigkeit sein. Merz verteidigt die Ukraine-Unterstützung gegen &quot;ganz links und ganz rechts&quot;.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/79660451_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79662889</guid>
+   <pubDate>Wed, 14 Oct 2026 16:59:00 GMT</pubDate>
+   <title>Was Kabilas Rebellen-Koalition für den Konflikt im Kongo bedeutet</title>
+   <link>https://www.dw.com/de/was-kabilas-rebellen-koalition-für-den-konflikt-im-kongo-bedeutet/a-79662889?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Kongos Ex-Präsident Joseph Kabila verbündet sich mit der M23 und weiteren Rebellengruppen. Was bedeutet die neue Allianz FRN für den Friedensprozess im Osten der Demokratischen Republik Kongo?</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79650191_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79651845</guid>
+   <pubDate>Wed, 14 Oct 2026 15:00:00 GMT</pubDate>
+   <title>Erbschaftssteuer: Wackeln Privilegien für Firmenerben?</title>
+   <link>https://www.dw.com/de/erbschaftssteuer-wackeln-privilegien-für-firmenerben/a-79651845?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Wer ein kleines Vermögen erbt, zahlt oft einen höheren Steuersatz als Millionenerben großer Unternehmen. Mit dieser Ungleichbehandlung befasst sich nun das Bundesverfassungsgericht.</description>
+   <category>Wirtschaft</category>
+   <enclosure url="https://static.dw.com/image/79660118_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79658319</guid>
+   <pubDate>Wed, 14 Oct 2026 14:26:00 GMT</pubDate>
+   <title>Ungarn beendet ein Kapitel staatlicher Homophobie</title>
+   <link>https://www.dw.com/de/ungarn-beendet-ein-kapitel-staatlicher-homophobie/a-79658319?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Jahrelang stilisierte Viktor Orbans System queere Menschen zur Gefahr für Kinder. Nun streicht Peter Magyars Regierung absurde Verbote aus einem berüchtigten Gesetz. Doch der Streit um LGBTQ-Rechte ist nicht zu Ende.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79651134_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79658609</guid>
+   <pubDate>Wed, 14 Oct 2026 14:25:00 GMT</pubDate>
+   <title>Frauenfußball boomt - aber viele verdienen kaum Mindestlohn</title>
+   <link>https://www.dw.com/de/frauenfußball-boomt-aber-viele-verdienen-kaum-mindestlohn/a-79658609?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Auf den ersten Blick wirkt der Frauenfußball gesund wie nie zuvor - doch hinter dem Milliarden-Boom verbergen sich prekäre Gehälter, psychische Krisen und strukturelle Lücken. Was das für die Zukunft des Sports bedeutet.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79659702_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79657908</guid>
+   <pubDate>Wed, 14 Oct 2026 12:26:00 GMT</pubDate>
+   <title>Türkei: Razzia beim oppositionsnahen Sender Halk TV</title>
+   <link>https://www.dw.com/de/türkei-razzia-beim-oppositionsnahen-sender-halk-tv/a-79657908?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Im Zuge einer Razzia bei dem oppositionsnahen Sender Halk TV stürmt die Polizei die Zentrale. Am selben Tag steht Präsidentschaftskandidat Ekrem İmamoğlu vor Gericht.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79657001_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79657712</guid>
+   <pubDate>Wed, 14 Oct 2026 10:41:00 GMT</pubDate>
+   <title>Trump kündigt Erschließung von Rohstoffen in Grönland an</title>
+   <link>https://www.dw.com/de/trump-kündigt-erschließung-von-rohstoffen-in-grönland-an/a-79657712?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Der US-Präsident verfolgt seine Grönland-Pläne weiter. Nach dem Abkommen mit Dänemark über eine stärkere amerikanische Militärpräsenz nimmt er nun die Öl- und Gasvorkommen auf der Insel ins Visier.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/75520283_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79654191</guid>
+   <pubDate>Wed, 14 Oct 2026 05:30:00 GMT</pubDate>
+   <title>Trumps schlechter Deal mit Putin: Darum bleibt Diesel teuer</title>
+   <link>https://www.dw.com/de/trumps-schlechter-deal-mit-putin-darum-bleibt-diesel-teuer/a-79654191?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Als größter Diesel-Exporteur der Welt profitieren die USA von hohen Preisen. Im Inland hingegen ächzt die Bevölkerung unter gestiegenen Lebenshaltungskosten. Warum Trumps Deal mit Russland daran nichts ändern wird.</description>
+   <category>Wirtschaft</category>
+   <enclosure url="https://static.dw.com/image/79654930_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79649583</guid>
+   <pubDate>Tue, 13 Oct 2026 19:55:00 GMT</pubDate>
+   <title>Analyse: Sind Ausländer wirklich krimineller als Deutsche?</title>
+   <link>https://www.dw.com/de/analyse-sind-ausländer-wirklich-krimineller-als-deutsche/a-79649583?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>In der Polizeilichen Kriminalstatistik des BKA tauchen Menschen ohne deutschen Pass im Verhältnis häufiger auf als Deutsche. Eine neue Studie zeigt, woran das liegt.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/75738110_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79649648</guid>
+   <pubDate>Tue, 13 Oct 2026 12:10:00 GMT</pubDate>
+   <title>Urbig statt Neuer: Schleichende Wachablösung im Bayern-Tor?</title>
+   <link>https://www.dw.com/de/urbig-statt-neuer-schleichende-wachablösung-im-bayern-tor/a-79649648?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach dem Patzer beim FC Augsburg wird die Frage heiß diskutiert, wie lange Manuel Neuer noch Nummer eins des FC Bayern bleiben sollte. Seinen Nachfolger hat er selbst aufgebaut, aber schafft er den rechtzeitigen Abgang?</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79650344_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79644973</guid>
+   <pubDate>Tue, 13 Oct 2026 10:56:00 GMT</pubDate>
+   <title>Warum Berlin eine strengere EU-Handelspolitik gegen China unterstützt</title>
+   <link>https://www.dw.com/de/warum-berlin-eine-strengere-eu-handelspolitik-gegen-china-unterstützt/a-79644973?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Deutschland hat sich aus Angst vor Vergeltungsmaßnahmen lange gegen strengere Maßnahmen gegen China gewehrt. Doch der zunehmende Druck auf Schlüsselindustrien führt nun zu einem härteren handelspolitischen Kurs.</description>
+   <category>NRS-Import</category>
+   <enclosure url="https://static.dw.com/image/74057341_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79648930</guid>
+   <pubDate>Tue, 13 Oct 2026 10:36:00 GMT</pubDate>
+   <title>Mindestens fünf Tote durch Wirbelstürme in Mexiko</title>
+   <link>https://www.dw.com/de/mindestens-fünf-tote-durch-wirbelstürme-in-mexiko/a-79648930?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Das Klimaphänomen El Niño führt in dieser Saison zu besonders vielen Wirbelstürmen im Pazifik. Nun haben der Wirbelsturm &quot;Simon&quot; und der Hurrikan &quot;Rachel&quot; in Mexiko erste Opfer gefordert.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79649122_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79640437</guid>
+   <pubDate>Tue, 13 Oct 2026 08:17:00 GMT</pubDate>
+   <title>Iran: Machtkämpfe inmitten der Krise</title>
+   <link>https://www.dw.com/de/iran-machtkämpfe-inmitten-der-krise/a-79640437?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Hardliner erhöhen den Druck auf Irans Regierung und fordern die Amtsenthebung von Außenminister Araghtschi. Auch der Rücktritt des Ölministers bietet Präsident Peseschkian keine Entlastung.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79638716_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79646257</guid>
+   <pubDate>Mon, 12 Oct 2026 16:02:00 GMT</pubDate>
+   <title>Ukraine-Krieg: Trumps Diesel-Deal mit Russland und die Folgen</title>
+   <link>https://www.dw.com/de/ukraine-krieg-trumps-diesel-deal-mit-russland-und-die-folgen/a-79646257?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Donald Trump will den Kauf russischen Diesels erlauben, was im In- und Ausland kritisiert wird. Was ist der Grund für die Entscheidung des US-Präsidenten und was soll die Ukraine tun? Die DW hat mit Experten gesprochen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79626408_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79643240</guid>
+   <pubDate>Mon, 12 Oct 2026 15:34:00 GMT</pubDate>
+   <title>Saudi-Arabien unter Druck: Der schwierige Kampf gegen die Huthi</title>
+   <link>https://www.dw.com/de/saudi-arabien-unter-druck-der-schwierige-kampf-gegen-die-huthi/a-79643240?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Raketenangriffe auf Flughäfen und Energieanlagen setzen Saudi-Arabien unter Druck. Riad sucht internationale Unterstützung, doch ob eine neue Offensive gegen die Huthi Erfolg haben kann, ist ungewiss.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79631891_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79631337</guid>
+   <pubDate>Mon, 12 Oct 2026 14:21:00 GMT</pubDate>
+   <title>Anna Netrebko: Umstrittener Opernstar in Bonn</title>
+   <link>https://www.dw.com/de/anna-netrebko-umstrittener-opernstar-in-bonn/a-79631337?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Ein Weltstar kommt in das kleine Opernhaus in der ehemaligen Bundeshauptstadt. Der Jubel ist groß. Die Kritik ebenso laut - und nicht nur an ihrer Person.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/79618917_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79642250</guid>
+   <pubDate>Mon, 12 Oct 2026 13:47:00 GMT</pubDate>
+   <title>Alexander Zverev: Neue Nummer eins der Tennis-Weltrangliste</title>
+   <link>https://www.dw.com/de/alexander-zverev-neue-nummer-eins-der-tennis-weltrangliste/a-79642250?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Alexander Zverev krönt eine historische Saison: Deutschlands bester Tennisprofi wird am Jahresende die Nummer eins der Weltrangliste sein - und ist damit sogar erfolgreicher als Tennislegende Boris Becker.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79642984_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79518510</guid>
+   <pubDate>Mon, 12 Oct 2026 10:38:00 GMT</pubDate>
+   <title>Verschwörungstheorien: Wie prüfe ich, was stimmen könnte?</title>
+   <link>https://www.dw.com/de/verschwörungstheorien-wie-prüfe-ich-was-stimmen-könnte/a-79518510?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Verschwörungen gibt es und wird es immer geben. Die Frage ist, wie sich absurde von wahrscheinlichen Verschwörungstheorien unterscheiden lassen. Dabei hilft ein gewisses Maß an Misstrauen - auch sich selbst gegenüber.</description>
+   <category>Wissenschaft</category>
+   <enclosure url="https://static.dw.com/image/79609996_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79637337</guid>
+   <pubDate>Mon, 12 Oct 2026 08:54:00 GMT</pubDate>
+   <title>Angriffe trotz &quot;Energie-Waffenruhe&quot; in der Ukraine</title>
+   <link>https://www.dw.com/de/angriffe-trotz-energie-waffenruhe-in-der-ukraine/a-79637337?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach seinem Diesel-Deal mit Russland hat US-Präsident Trump eine &quot;Energie-Waffenruhe&quot; zwischen Kyjiw und Moskau verkündet. Doch nur wenige Stunden später gibt es neue Angriffe auf ukrainische Energieanlagen.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/75812842_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">43060864</guid>
+   <pubDate>Mon, 12 Oct 2026 08:02:00 GMT</pubDate>
+   <title>125 Jahre &quot;Buddenbrooks&quot; von Thomas Mann</title>
+   <link>https://www.dw.com/de/125-jahre-buddenbrooks-von-thomas-mann/a-43060864?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Erfolg, Pflichtgefühl und der Druck, Erwartungen zu erfüllen: In den &quot;Buddenbrooks&quot; erzählt Thomas Mann vom Zerbrechen einer Familie. Ein Roman, der nichts von seiner Aktualität verloren hat.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/19461103_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79613980</guid>
+   <pubDate>Sun, 11 Oct 2026 19:58:00 GMT</pubDate>
+   <title>Warum steigen Krebserkrankungen bei Menschen unter 50?</title>
+   <link>https://www.dw.com/de/warum-steigen-krebserkrankungen-bei-menschen-unter-50/a-79613980?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Bei jungen Menschen wird weltweilt immer häufiger Krebs diagnostiziert, insbesondere Darmkrebs. Dafür gibt es verschiedene Gründe.</description>
+   <category>Gesundheit</category>
+   <enclosure url="https://static.dw.com/image/75995495_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79583983</guid>
+   <pubDate>Sun, 11 Oct 2026 14:12:00 GMT</pubDate>
+   <title>Der Südsudan auf ungewissem Weg zu den ersten Wahlen</title>
+   <link>https://www.dw.com/de/der-südsudan-auf-ungewissem-weg-zu-den-ersten-wahlen/a-79583983?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Im Dezember sollen die ersten Parlamentswahlen im Südsudan abgehalten werden. Doch anhaltende Unsicherheit, politische Spannungen und eine fehlende Wählerregistrierung werfen Fragen auf, ob das gelingen kann.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/69790212_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79632628</guid>
+   <pubDate>Sun, 11 Oct 2026 11:07:00 GMT</pubDate>
+   <title>Gescheiterte Hinrichtung: Christa Pike zurück im Gefängnis</title>
+   <link>https://www.dw.com/de/gescheiterte-hinrichtung-christa-pike-zurück-im-gefängnis/a-79632628?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die verurteilte Mörderin wird nun in der Haftanstalt weiter medizinisch versorgt. Wie ihre Zukunft aussieht, ist weiter ungewiss.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79512677_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79620793</guid>
+   <pubDate>Sun, 11 Oct 2026 04:49:00 GMT</pubDate>
+   <title>Vertrauen in deutsches Bundesverfassungsgericht schwindet</title>
+   <link>https://www.dw.com/de/vertrauen-in-deutsches-bundesverfassungsgericht-schwindet/a-79620793?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>75 Jahre nach seiner Gründung verliert Deutschlands oberster Gerichtshof in der Bevölkerung an Vertrauen. Könnten Reformen bei der Nominierung von Kandidaten helfen? Und welchen Einfluss bekommt die AfD?</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/79455715_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79594065</guid>
+   <pubDate>Sat, 10 Oct 2026 12:07:00 GMT</pubDate>
+   <title>&quot;Ragebait&quot; ist Jugendwort des Jahres 2026</title>
+   <link>https://www.dw.com/de/ragebait-ist-jugendwort-des-jahres-2026/a-79594065?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Es war ein knappes Rennen der Top drei Kandidaten für das Jugendwort des Jahres: &quot;Ragebait&quot; hat die Abstimmung knapp vor &quot;Peak&quot; und &quot;Crashout&quot; gewonnen.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/79576231_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79621750</guid>
+   <pubDate>Sat, 10 Oct 2026 05:26:00 GMT</pubDate>
+   <title>Tigray: Eritrea schickt Truppen, Äthiopien Beschwerdebriefe</title>
+   <link>https://www.dw.com/de/tigray-eritrea-schickt-truppen-äthiopien-beschwerdebriefe/a-79621750?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Äthiopien gibt Eritrea die Schuld an einer Eskalation in Tigray. Eritrea schickt Truppen. Das Bündnis gegen Premier Abiy rückt enger zusammen - die möglichen regionalen Auswirkungen sind kaum zu überschätzen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79617676_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79493286</guid>
+   <pubDate>Fri, 9 Oct 2026 16:49:00 GMT</pubDate>
+   <title>Englische Schülerinnen fordern Verbot von Schuluniformen in Pornos</title>
+   <link>https://www.dw.com/de/englische-schülerinnen-fordern-verbot-von-schuluniformen-in-pornos/a-79493286?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Kurze Röcke, Kniestrümpfe, weiße Bluse: Schuluniformen sind ein weit verbreitetes Kostüm in pornografischen Videos. Das wollen englische Schülerinnen jetzt ändern - mit einer Petition.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/79497813_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79612830</guid>
+   <pubDate>Fri, 9 Oct 2026 13:18:00 GMT</pubDate>
+   <title>UEFA sucht Herausforderer für FIFA-Präsident Gianni Infantino - die Frist läuft im November ab</title>
+   <link>https://www.dw.com/de/uefa-sucht-herausforderer-für-fifa-präsident-gianni-infantino-die-frist-läuft-im-november-ab/a-79612830?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die UEFA hat in Berlin einen Fahrplan zur Ablösung von FIFA-Präsident Gianni Infantino beschlossen. Bis zum 18. November muss ein Gegenkandidat her - doch ein Name fehlt noch.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79613352_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79599941</guid>
+   <pubDate>Fri, 9 Oct 2026 10:37:00 GMT</pubDate>
+   <title>Finnland: Dämmerung über dem glücklichsten Land der Welt</title>
+   <link>https://www.dw.com/de/finnland-dämmerung-über-dem-glücklichsten-land-der-welt/a-79599941?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die Finnen könnten zufrieden sein - doch die Schulden des Landes drücken. Russlands Krieg in der Ukraine hat die fiskalische Belastung noch weiter erhöht. Kann der nordische Staat also einen weiteren Schock verkraften?</description>
+   <category>Wirtschaft</category>
+   <enclosure url="https://static.dw.com/image/79571792_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79582495</guid>
+   <pubDate>Thu, 8 Oct 2026 17:44:00 GMT</pubDate>
+   <title>Iran: Mehr Druck auf Frauen ohne Hidschab</title>
+   <link>https://www.dw.com/de/iran-mehr-druck-auf-frauen-ohne-hidschab/a-79582495?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Immer mehr Frauen in der Islamischen Republik widersetzen sich der Hidschab-Pflicht. Hardliner setzen zunehmend auf sozialen Druck - statt auf die &quot;Sittenpolizei&quot; auf der Straße.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/68866499_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79577044</guid>
+   <pubDate>Thu, 8 Oct 2026 13:07:00 GMT</pubDate>
+   <title>Klimawandel gefährdet Sardinen - das &quot;Superfood der Adria&quot;</title>
+   <link>https://www.dw.com/de/klimawandel-gefährdet-sardinen-das-superfood-der-adria/a-79577044?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Einst standen Sardinenfabriken für den industriellen Aufbruch an der kroatischen Küste. Nun bedrohen Klimawandel und Fischschwund den verbliebenen Rest der Branche. Doch der Tourismus ist keine nachhaltige Alternative.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79572977_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79577728</guid>
+   <pubDate>Thu, 8 Oct 2026 10:25:00 GMT</pubDate>
+   <title>Deutschland schrumpft ohne Zuwanderung - aber nicht überall</title>
+   <link>https://www.dw.com/de/deutschland-schrumpft-ohne-zuwanderung-aber-nicht-überall/a-79577728?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Bis 2045 wird es mehr Alte, weniger Arbeitskräfte und insgesamt weniger Einwohner in Deutschland geben. Doch es wird Orte geben, die trotzdem wachsen. Dafür müssen sie viel bieten.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/73627827_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79577720</guid>
+   <pubDate>Wed, 7 Oct 2026 13:47:00 GMT</pubDate>
+   <title>Springt Äthiopiens Tigray-Krieg auf Eritrea über?</title>
+   <link>https://www.dw.com/de/springt-äthiopiens-tigray-krieg-auf-eritrea-über/a-79577720?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Äthiopiens Ministerpräsident Abiy Ahmed festigt seine Macht - und kalkuliert mit einem regionalen Krieg in Tigray. Doch seine Gegner schließen die Reihen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79554493_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79547549</guid>
+   <pubDate>Wed, 7 Oct 2026 11:28:00 GMT</pubDate>
+   <title>Pest-Verdacht in Sibirien: Was bisher bekannt ist</title>
+   <link>https://www.dw.com/de/pest-verdacht-in-sibirien-was-bisher-bekannt-ist/a-79547549?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach dem Tod einer Labormitarbeiterin wächst die Sorge vor der hochansteckenden Lungenpest. Während Russland einen Ausbruch dementiert, fordern internationale Behörden Aufklärung. Was über den Erreger bekannt ist.</description>
+   <category>Wissenschaft</category>
+   <enclosure url="https://static.dw.com/image/79548176_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79574118</guid>
+   <pubDate>Wed, 7 Oct 2026 10:13:00 GMT</pubDate>
+   <title>Messi weint, Ronaldo flüchtet: Das Ende zweier Ären</title>
+   <link>https://www.dw.com/de/messi-weint-ronaldo-flüchtet-das-ende-zweier-ären/a-79574118?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Zwei große Nationalmannschaftskarrieren im Fußball gehen zu Ende. Doch während Lionel Messi in Argentinien als gefeierter Held abtritt, flüchtet Cristiano Ronaldo als beleidigter Altstar von Portugals Selecao.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79576159_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79571627</guid>
+   <pubDate>Wed, 7 Oct 2026 10:09:00 GMT</pubDate>
+   <title>Chemie-Nobelpreis geht an Forscher aus Frankreich und Japan</title>
+   <link>https://www.dw.com/de/chemie-nobelpreis-geht-an-forscher-aus-frankreich-und-japan/a-79571627?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Der Chemie-Nobelpreis würdigt in diesem Jahr zwei Forscher für grundlegende Entdeckungen zur Entstehung asymmetrischer Moleküle. Ihre Arbeit ist auch für die Entwicklung von Arzneimitteln wichtig.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/63282095_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79564001</guid>
+   <pubDate>Wed, 7 Oct 2026 07:23:00 GMT</pubDate>
+   <title>Iran: Die politische Macht der Musik</title>
+   <link>https://www.dw.com/de/iran-die-politische-macht-der-musik/a-79564001?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Iranische Behörden wollen bekannte Sänger aus der Diaspora zurückholen. Der Staat versucht, Musik für sich zu instrumentalisieren. Doch Musik ist zugleich Ausdruck des Widerstands.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/56948295_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79568186</guid>
+   <pubDate>Wed, 7 Oct 2026 04:59:00 GMT</pubDate>
+   <title>Donald Trumps Wahlkampf auf Kosten der Steuerzahler</title>
+   <link>https://www.dw.com/de/donald-trumps-wahlkampf-auf-kosten-der-steuerzahler/a-79568186?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Geldversprechen, ein Sonderparteitag und ungewöhnliche Wahlwerbespots: Donald Trump zieht vor den wichtigen Zwischenwahlen in den USA alle Register. Einige seiner Methoden könnten aber illegal sein.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79214758_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79562855</guid>
+   <pubDate>Tue, 6 Oct 2026 15:33:00 GMT</pubDate>
+   <title>Offensive gegen Huthi: Kampf um Zukunft des Jemen</title>
+   <link>https://www.dw.com/de/offensive-gegen-huthi-kampf-um-zukunft-des-jemen/a-79562855?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Jemens Regierungstruppen gehen gegen die Huthi in die Offensive. Doch die Erfolge am Bab al-Mandab sind umstritten. Entscheidend ist, ob die zerstrittenen Gegner der Huthi ihre Kräfte koordinieren können.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79559397_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79558576</guid>
+   <pubDate>Tue, 6 Oct 2026 10:07:00 GMT</pubDate>
+   <title>Physik-Nobelpreis geht an Francis Halzen aus Belgien</title>
+   <link>https://www.dw.com/de/physik-nobelpreis-geht-an-francis-halzen-aus-belgien/a-79558576?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>In der Arktis fängt ein riesiger Eiswürfel &quot;Geisterteilchen&quot; ein. Die wissenschaftlichen Grundlagen dafür gehen zum Teil auf die Arbeit des diesjährigen Nobelpreisträgers für Physik zurück.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/63282045_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79476051</guid>
+   <pubDate>Mon, 5 Oct 2026 13:29:00 GMT</pubDate>
+   <title>Ist der deutsch-israelische Jugendaustausch am Ende oder gelingt trotz Krieg und Krisen ein Neubeginn?</title>
+   <link>https://www.dw.com/de/ist-der-deutsch-israelische-jugendaustausch-am-ende-oder-gelingt-trotz-krieg-und-krisen-ein-neubeginn/a-79476051?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Erst Corona, dann der Terrorangriff der Hamas, jetzt der Krieg mit dem Iran. Der deutsch-israelische Jugendaustausch findet nur noch auf Sparflamme statt.</description>
+   <category>Deutschland</category>
+   <enclosure url="https://static.dw.com/image/79263276_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79523704</guid>
+   <pubDate>Sun, 4 Oct 2026 16:54:00 GMT</pubDate>
+   <title>&quot;Superintelligenz&quot; statt KI: Trumps neue Sprachregelung</title>
+   <link>https://www.dw.com/de/superintelligenz-statt-ki-trumps-neue-sprachregelung/a-79523704?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Donald Trump hat die US-Behörden angeordnet, statt &quot;Künstliche Intelligenz&quot; künftig den Begriff &quot;Superintelligenz&quot; zu nutzen. Warum der US-Präsident KI für unpassend hält und was Tech-Experten dazu sagen.</description>
+   <category>Wissenschaft</category>
+   <enclosure url="https://static.dw.com/image/79428047_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79528258</guid>
+   <pubDate>Sat, 3 Oct 2026 09:44:00 GMT</pubDate>
+   <title>Trump: Diesel-Drohung war nicht ernst gemeint</title>
+   <link>https://www.dw.com/de/trump-diesel-drohung-war-nicht-ernst-gemeint/a-79528258?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die G7-Staaten haben - auch auf Druck der USA - ihre Diesel-Reserven freigegeben. Zuvor hatte US-Präsident Donald Trump mit einem Exportstopp gedroht. Nun rudert er zurück.</description>
+   <category>Aktuelles</category>
+   <enclosure url="https://static.dw.com/image/79528408_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79517890</guid>
+   <pubDate>Fri, 2 Oct 2026 12:57:00 GMT</pubDate>
+   <title>Bundestrainer Jürgen Klopp reagiert verständnislos auf Rassismus gegen das DFB-Team</title>
+   <link>https://www.dw.com/de/bundestrainer-jürgen-klopp-reagiert-verständnislos-auf-rassismus-gegen-das-dfb-team/a-79517890?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Rassistische Kommentare begleiten die DFB-Elf seit Tagen. Rund um das Spiel gegen Serbien antwortet jeder auf seine Weise: Klopp mit klaren Worten, sein Team mit starkem Auftritt und die Fans mit viel Schwarz-Rot-Gold.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79509079_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79488108</guid>
+   <pubDate>Thu, 1 Oct 2026 09:26:00 GMT</pubDate>
+   <title>PTBS in der Ukraine: Wie der Krieg die Psyche belastet</title>
+   <link>https://www.dw.com/de/ptbs-in-der-ukraine-wie-der-krieg-die-psyche-belastet/a-79488108?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Fast ein Drittel der ukrainischen Bevölkerung erfüllt die Kriterien für eine Posttraumatische Belastungsstörung. Ein zentraler Auslöser sind Russlands Angriffskrieg und seine Folgen – auch jenseits der Front.</description>
+   <category>Gesundheit</category>
+   <enclosure url="https://static.dw.com/image/68630377_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79460218</guid>
+   <pubDate>Mon, 28 Sep 2026 13:00:00 GMT</pubDate>
+   <title>Václav-Havel-Preis für Nasrin Sotoudeh</title>
+   <link>https://www.dw.com/de/václav-havel-preis-für-nasrin-sotoudeh/a-79460218?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die iranische Menschenrechtsanwältin Nasrin Sotoudeh wurde mit dem Václav-Havel-Menschenrechtspreis des Europarats ausgezeichnet. Sie setzt sich für die Rechte von Frauen, Kindern und politischen Gefangenen im Iran ein.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/67390191_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79431059</guid>
+   <pubDate>Fri, 25 Sep 2026 12:53:00 GMT</pubDate>
+   <title>FIFA-Präsident Infantino unter Beschuss: Bundesliga und andere Top-Fußballligen stellen Forderungen</title>
+   <link>https://www.dw.com/de/fifa-präsident-infantino-unter-beschuss-bundesliga-und-andere-top-fußballligen-stellen-forderungen/a-79431059?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Die vier mächtigsten Fußball-Ligen Europas, darunter Bundesliga und Premier League, fordern weitreichendere Reformen von FIFA-Präsident Gianni Infantino. Seinen Rücktritt verlangen sie aber nicht.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/78200301_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79411552</guid>
+   <pubDate>Fri, 25 Sep 2026 05:34:00 GMT</pubDate>
+   <title>Warum der Tigray-Krieg auf das Horn von Afrika übergreifen könnte</title>
+   <link>https://www.dw.com/de/warum-der-tigray-krieg-auf-das-horn-von-afrika-übergreifen-könnte/a-79411552?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Ein neuer Krieg in Tigray könnte weit über Äthiopien hinausreichen. Eritrea, Sudan, die Golfstaaten und das Rote Meer sind durch konkurrierende Interessen verbunden – und erhöhen das Risiko regionaler Eskalation.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79406956_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79384095</guid>
+   <pubDate>Wed, 23 Sep 2026 15:45:00 GMT</pubDate>
+   <title>Warum Gewalt gegen Frauen im südlichen Afrika anhält</title>
+   <link>https://www.dw.com/de/warum-gewalt-gegen-frauen-im-südlichen-afrika-anhält/a-79384095?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Neun Frauen sind seit Juli in Ekurhuleni, östlich von Johannesburg, getötet worden. Die jüngsten Fälle haben in Südafrika die Debatte über geschlechtsspezifische Gewalt und Femizide erneut entfacht.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79359741_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79326254</guid>
+   <pubDate>Fri, 18 Sep 2026 13:03:00 GMT</pubDate>
+   <title>Indiens Sprachvielfalt und die Macht der KI</title>
+   <link>https://www.dw.com/de/indiens-sprachvielfalt-und-die-macht-der-ki/a-79326254?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Künstliche Intelligenz könnte kleinen Sprachen in Indien neue Sichtbarkeit verschaffen. Doch dafür braucht es Daten - und die sind höchst ungleich verteilt. Wer entscheidet, welche Sprachen digital sichtbar werden?</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79325116_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79278412</guid>
+   <pubDate>Thu, 17 Sep 2026 06:24:00 GMT</pubDate>
+   <title>Frauenfußball boomt: DFB-Vize Celia Sasic will mehr</title>
+   <link>https://www.dw.com/de/frauenfußball-boomt-dfb-vize-celia-sasic-will-mehr/a-79278412?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Rekordquoten, neue Vorbilder, mehr junge Spielerinnen: Der Frauenfußball erlebt einen Aufbruch. Doch bei Gehältern, Ausbildung und Strukturen gibt es weiter Nachholbedarf.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/74947639_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79226546</guid>
+   <pubDate>Fri, 11 Sep 2026 15:30:00 GMT</pubDate>
+   <title>Roma-Künstler Norbert Olah: Zwischen Orban und Aliens</title>
+   <link>https://www.dw.com/de/roma-künstler-norbert-olah-zwischen-orban-und-aliens/a-79226546?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Norbert Olah ist Künstler - und Rom. Lange mied er seine Herkunft als künstlerisches Thema, aus Angst, darauf reduziert zu werden. Dann begann er, genau damit zu arbeiten. Über die Kunst, sich nicht festlegen zu lassen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/79206028_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">77453313</guid>
+   <pubDate>Thu, 10 Sep 2026 08:57:00 GMT</pubDate>
+   <title>Aus für das Goethe-Institut in Russland: &quot;Ende einer Ära&quot;</title>
+   <link>https://www.dw.com/de/aus-für-das-goethe-institut-in-russland-ende-einer-ära/a-77453313?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Das Goethe-Institut gehörte zu den letzten in Russland noch tätigen deutschen Einrichtungen. Moskau hatte das Aus verkündet. Zum 13. September ist nun für die Beschäftigten dort Schluss.</description>
+   <category>Kultur</category>
+   <enclosure url="https://static.dw.com/image/78815268_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79201138</guid>
+   <pubDate>Wed, 9 Sep 2026 13:30:00 GMT</pubDate>
+   <title>EU-Sportkommissar Glenn Micallef: &quot;FIFA schadet dem Fußball&quot;</title>
+   <link>https://www.dw.com/de/eu-sportkommissar-glenn-micallef-fifa-schadet-dem-fußball/a-79201138?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Der EU-Kommissar aus Malta kritisiert den Weltverband scharf. Die geplante Teilprivatisierung der WM-Vermarktung sei ein weiteres Beispiel für schlechte Führung. Zugleich wächst der Druck auf FIFA-Präsident Infantino.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79190791_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79158816</guid>
+   <pubDate>Wed, 9 Sep 2026 08:25:00 GMT</pubDate>
+   <title>Karriere oder Kinder: Eizellen einfrieren im Frauenfußball</title>
+   <link>https://www.dw.com/de/karriere-oder-kinder-eizellen-einfrieren-im-frauenfußball/a-79158816?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Spaniens Fußballverband will Nationalspielerinnen während ihrer Karriere das Einfrieren von Eizellen finanzieren. Spielerinnen begrüßen den Schritt, zugleich gibt es Bedenken mit Blick auf Gesundheit und Wohlbefinden.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/79146029_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">79148305</guid>
+   <pubDate>Tue, 8 Sep 2026 19:35:00 GMT</pubDate>
+   <title>Parteitag in Dallas: Wie Trump die Zwischenwahlen prägen will</title>
+   <link>https://www.dw.com/de/parteitag-in-dallas-wie-trump-die-zwischenwahlen-prägen-will/a-79148305?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Mit einem ungewöhnlichen Parteitag wollen die Republikaner ihre Basis für die US-Zwischenwahlen 2026 mobilisieren. Doch schlechte Umfragen, hohe Lebenshaltungskosten und der Iran-Krieg erschweren Trumps Leistungsschau.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/57921058_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">78549082</guid>
+   <pubDate>Wed, 2 Sep 2026 12:33:00 GMT</pubDate>
+   <title>Wie neue Rechenzentren das digitale Afrika voranbringen</title>
+   <link>https://www.dw.com/de/wie-neue-rechenzentren-das-digitale-afrika-voranbringen/a-78549082?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>In Afrika entstehen zügig hochmoderne Rechenzentren, die regionale Wirtschaftsräume vernetzen. Doch viele ärmere Afrikaner bleiben außen vor. Der technologische Fortschritt droht so, eine Spaltung zu vertiefen.</description>
+   <category>Welt</category>
+   <enclosure url="https://static.dw.com/image/73183132_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">78550903</guid>
+   <pubDate>Sun, 30 Aug 2026 15:35:00 GMT</pubDate>
+   <title>Warum ist es so schwer, Social Media zu regulieren?</title>
+   <link>https://www.dw.com/de/warum-ist-es-so-schwer-social-media-zu-regulieren/a-78550903?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Meta und anderen Social-Media-Plattformen werden mit Klagen überzogen. Ihnen wird vorgeworfen, insbesondere Kinder durch ihre Algorithmen abhängig zu machen. Konzepte zu Regulierung und Schutz werden gesucht.</description>
+   <category>Wirtschaft</category>
+   <enclosure url="https://static.dw.com/image/77572589_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+  <item>
+   <guid isPermaLink="false">78332864</guid>
+   <pubDate>Wed, 12 Aug 2026 11:55:00 GMT</pubDate>
+   <title>Fußball-WM sorgt für Boom bei Smartphone-Spielen</title>
+   <link>https://www.dw.com/de/fußball-wm-sorgt-für-boom-bei-smartphone-spielen/a-78332864?maca=de-rss-de-all-1119-xml-mrss</link>
+   <description>Nach der Weltmeisterschaft und vor dem Start der nationalen Ligen haben viele Fans noch nicht genug vom Fußball. Hobbyprogrammierer sorgen mit neuen Smartphones-Games für weitere Fußballkost.</description>
+   <category>Sport</category>
+   <enclosure url="https://static.dw.com/image/78229839_302.jpg" type="image/jpeg" length="2000"/>
+  </item>
+ </channel>
+</rss>
