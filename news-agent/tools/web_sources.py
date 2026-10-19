@@ -56,6 +56,15 @@ def links(base, x):
 def one(s):
     n, u = s['n'], s['url']
     r = {'n': n, 'url': u}
+    if s.get('rss'):  # RSS из столбца H таблицы: читается вместо ленты, время у каждой записи
+        try:
+            st, _, fx = get(s['rss'])
+            its = parse_feed(fx)
+            if its:
+                open(f'{out}/feeds/{n}.xml', 'w').write(fx)
+                r.update(status=st, mode='rss-table', feed=s['rss'], items=its); return r
+        except Exception:
+            pass
     try:
         st, final, x = get(u)
         r['status'] = st
@@ -84,9 +93,32 @@ def one(s):
     r.setdefault('mode', 'page')
     return r
 
+def from_html(r, x):
+    if re.search(r'<(rss|feed)[\s>]', x[:2000]) or '<item' in x:
+        r['mode'] = 'rss-browser'; r['items'] = parse_feed(html.unescape(x))
+    else:
+        # сайт мог переехать на другой домен (Euractiv -> rapporteur.com): берём адрес страницы из canonical
+        c = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', x) or re.search(r'<meta[^>]+property="og:url"[^>]+content="([^"]+)"', x)
+        r['mode'] = 'browser'; r['links'] = links(c.group(1) if c else r['url'], x)
+
 S = [s for s in json.load(open(src)) if s['kind'] == 'web']
 with concurrent.futures.ThreadPoolExecutor(12) as ex:
     res = list(ex.map(one, S))
+
+# Сайты, закрытые для простого запроса (403, обрыв), открываем настоящим браузером, как в пилотах.
+fail = [r for r in res if str(r.get('status')).startswith('ERR')]
+if fail:
+    bdir = f'{out}/browser'; os.makedirs(bdir, exist_ok=True)
+    js = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'browser_fetch.js')
+    import subprocess
+    subprocess.run(['node', js, bdir] + [f"{r['n']}={r['url']}" for r in fail], timeout=120 + 75 * len(fail))
+    for r in fail:
+        f = f"{bdir}/{r['n']}.html"
+        if os.path.exists(f) and os.path.getsize(f) > 2000:
+            x = open(f).read()
+            open(f"{out}/pages/{r['n']}.html", 'w').write(x)
+            r['status_first'] = r['status']; r['status'] = 'browser'
+            from_html(r, x)
 json.dump(res, open(f'{out}/web_index.json', 'w'), ensure_ascii=False, indent=0)
 for r in res:
     print(r['n'], r.get('status'), r.get('mode'), len(r.get('items', [])), len(r.get('links', [])), r['url'][:60])
