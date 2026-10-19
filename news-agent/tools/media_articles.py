@@ -8,12 +8,13 @@ def meta(x, keys):
     for k in keys:
         m = re.search(r'"%s"\s*:\s*"([^"]+)"' % k, x) or re.search(r'<meta[^>]+(?:property|name|itemprop)="%s"[^>]+content="([^"]+)"' % k, x) or re.search(r'<meta[^>]+content="([^"]+)"[^>]+(?:property|name|itemprop)="%s"' % k, x)
         if m: return m.group(1)
-def one(u):
+def one(u, x=None):
     fn = os.path.join(OUT, hashlib.md5(u.encode()).hexdigest()[:12] + '.json')
-    try:
-        x = get(u)
-    except Exception as e:
-        return {'url': u, 'error': str(e)[:100]}
+    if x is None:
+        try:
+            x = get(u)
+        except Exception as e:
+            return {'url': u, 'error': str(e)[:100]}
     title = meta(x, ['og:title', 'headline']) or ''
     pub = meta(x, ['datePublished', 'article:published_time', 'published_time', 'og:published_time', 'DC.date', 'dcterms.date', 'date', 'pubdate', 'publish-date'])
     if not pub:
@@ -32,4 +33,19 @@ def one(u):
     return {k: d[k] for k in ('url', 'title', 'published', 'modified')} | {'n': len(paras), 'file': fn}
 urls = [l.strip() for l in sys.stdin if l.strip()]
 with concurrent.futures.ThreadPoolExecutor(8) as ex:
-    for r in ex.map(one, urls): print(json.dumps(r, ensure_ascii=False))
+    res = list(ex.map(one, urls))
+# Статьи, закрытые для простого запроса (403 у Суспільного и др.), скачиваем настоящим браузером.
+fail = [r['url'] for r in res if 'error' in r]
+if fail:
+    import subprocess
+    bdir = os.path.join(OUT, 'browser'); os.makedirs(bdir, exist_ok=True)
+    js = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'browser_fetch.js')
+    names = {hashlib.md5(u.encode()).hexdigest()[:12]: u for u in fail}
+    subprocess.run(['node', js, bdir] + [f'{k}={u}' for k, u in names.items()], timeout=120 + 75 * len(fail), stdout=subprocess.DEVNULL)
+    got = {}
+    for k, u in names.items():
+        f = os.path.join(bdir, k + '.html')
+        if os.path.exists(f) and os.path.getsize(f) > 2000:
+            got[u] = one(u, open(f).read()) | {'via': 'browser'}
+    res = [got.get(r['url'], r) for r in res]
+for r in res: print(json.dumps(r, ensure_ascii=False))

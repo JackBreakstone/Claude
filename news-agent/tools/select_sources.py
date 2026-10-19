@@ -22,8 +22,10 @@ if missing: sys.exit(f'нет таких номеров в таблице: {miss
 S, web, x, tg = [], [], [], []
 for n in nums:
     _, country, name, url, typ, lang, prio = rows[n][:7]
+    rss = rows[n][7] if len(rows[n]) > 7 else None
     url = url.strip()
     s = {'n': n, 'country': country, 'name': name, 'url': url, 'type': typ, 'lang': lang, 'priority': prio}
+    if rss: s['rss'] = rss.strip()
     if 'x.com/' in url or 'twitter.com/' in url:
         s['kind'] = 'x'; x.append(url.rstrip('/').split('/')[-1].lstrip('@'))
     elif 't.me/' in url:
