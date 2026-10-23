@@ -140,6 +140,8 @@ https://t.me/GeneralStaffZSU/42662
 https://t.me/GeneralStaffZSU/42663
 https://t.me/GeneralStaffZSU/42665
 https://t.me/GeneralStaffZSU/42671
+https://t.me/GeneralStaffZSU/42672
+https://t.me/GeneralStaffZSU/42673
 https://t.me/Koretskyi_official/857
 https://t.me/Koretskyi_official/859
 https://t.me/Koretskyi_official/866
@@ -164,6 +166,7 @@ https://t.me/OP_UA/20255
 https://t.me/OP_UA/20259
 https://t.me/OP_UA/20261
 https://t.me/OP_UA/20262
+https://t.me/OP_UA/20287
 https://t.me/SBUkr/18879
 https://t.me/SBUkr/18890
 https://t.me/SBUkr/18912
@@ -279,6 +282,7 @@ https://t.me/stranaua/252585
 https://t.me/stranaua/252587
 https://t.me/stranaua/252589
 https://t.me/stranaua/252591
+https://t.me/stranaua/252595
 https://t.me/umerov_rustem/589
 https://t.me/umerov_rustem/590
 https://t.me/umerov_rustem/596
@@ -341,6 +345,7 @@ https://www.exteriores.gob.es/es/Comunicacion/NotasPrensa/Paginas/2026_NOTAS_P/A
 https://www.france24.com/en/tv-shows/talking-europe/20261023-europe-faces-threat-of-organised-sabotage-terrorist-attacks-estonian-fm-tsahkna
 https://www.ft.com/content/75a42e7d-1497-4760-bd75-1cbd083fc9a4
 https://www.ft.com/content/e26723df-9076-416c-957a-7fa3bd00b4d7
+https://www.ft.com/content/e67a3d0e-5893-45a5-b098-64a68a4ef032
 https://www.gov.pl/web/premier/nowe-mozliwosci-dla-krajowego-biznesu-polska-wzmacnia-relacje-z-azja
 https://www.hs.fi/politiikka/art-2000012351252.html
 https://www.hudson.org/events/special-address-ukrainian-president-volodymyr-zelenskyy
@@ -411,6 +416,7 @@ https://www.theguardian.com/world/2026/oct/23/eu-uk-summit-burnham-ukraine-defen
 https://www.theguardian.com/world/2026/oct/23/ukraine-troops-report-ongoing-problems-with-starlink-satellite-network
 https://www.theguardian.com/world/live/2026/oct/16/eu-von-der-leyen-russia-sanctions-diesel-fuel-zelenskyy-donald-trump-membership-migration-latest-news-updates
 https://www.theguardian.com/world/live/2026/oct/20/france-protests-paris-curfews-italy-europe-ukraine-latest-news-updates
+https://www.theguardian.com/world/live/2026/oct/23/starlink-ukraine-musk-trump-russia-black-sea-strikes-france-milan-europe-protests-latest-
 https://www.theguardian.com/world/live/2026/oct/23/starlink-ukraine-musk-trump-russia-black-sea-strikes-france-milan-europe-protests-latest-news-updates
 https://www.ukrinform.ua/rubric-ato/4175433-ukraina-vtratila-mozlivist-vikoristovuvati-starlink-dla-zbitta-reaktivnih-sahediv-zelenskij.html
 https://www.ukrinform.ua/rubric-ato/4175832-za-nic-unaslidok-udariv-rf-poskodzeni-ponad-desat-obektiv-energeticnoi-infrastrukturi-zelenskij.html
@@ -436,6 +442,9 @@ https://www.ukrinform.ua/rubric-polytics/4177259-zelenskij-poide-na-samit-g20-u-
 https://www.ukrinform.ua/rubric-polytics/4177529-stefancuk-peredav-muzeu-v-budapesti-kopiu-postanovi-radi-pro-viznanna-represij-srsr-proti-ugorciv-zlocinami.html
 https://www.ukrinform.ua/rubric-polytics/4177552-zelenskij-nazvav-umovi-spravedlivogo-miru-dla-ukraini-pripinenna-vognu-ta-garantii-bezpeki.html
 https://www.ukrinform.ua/rubric-polytics/4177590-premer-rumunii-obgovoriv-iz-koreckim-ataki-na-sudna-v-cornomu-mori.html
+https://www.ukrinform.ua/rubric-polytics/4177639-zelenskij-zaklikav-ssa-buti-poslidovnimi-v-sankcijnij-politici-sodo-rosii.html
+https://www.ukrinform.ua/rubric-polytics/4177642-karni-situacia-zi-starlink-v-ukraini-pidkreslue-riziki-zaleznosti-vid-amerikanskih-tehnologij.html
+https://www.ukrinform.ua/rubric-polytics/4177646-zelenskij-vvazae-so-kitaj-mae-dostatnij-vpliv-na-rosiu-abi-sponukati-ii-do-pripinenna-vijni
 https://www.ukrinform.ua/rubric-regions/4177577-u-moldovi-nepodalik-zitlovogo-budinku-upav-dron.html
 https://www.ukrinform.ua/rubric-society/4177438-bila-rumunii-tone-komercijne-sudno-z-ukrainskimi-morakami-ne-v
 https://www.ukrinform.ua/rubric-society/4177480-ukraina-povernula-z-rosijskogo-polonu-se-270-vijskovih.html
