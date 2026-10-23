@@ -1,10 +1,14 @@
 # Отбор кандидатов из web_index.json (+ страниц, снятых браузером) для полного чтения.
 # RSS: берём записи с временем в [from, to] (from — с запасом для «ситуации целиком»).
 # Страницы без RSS: ссылки из ленты; у официальных сайтов — первые N, у СМИ — только совпавшие с ключевыми словами.
-# Запуск: python3 pick_candidates.py raw_dir FROM_ISO TO_ISO > candidates.jsonl
+# Запуск: python3 pick_candidates.py raw_dir FROM_ISO TO_ISO [seen.txt] > candidates.jsonl
+# seen.txt (необязательно): URL публикаций, уже виденных в прошлых обзорах, по одному в строке; они пропускаются.
+# Страницы без даты (via=page): время не ищем, note='дата/время отсутствуют'; 'fetch' = True только при совпадении с ключевыми словами
+# (остальные — только заголовок, страницу целиком не скачиваем).
 import sys, os, re, json, html, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 raw, t0, t1 = sys.argv[1], sys.argv[2], sys.argv[3]
+SEEN = set(l.strip() for l in open(sys.argv[4])) if len(sys.argv) > 4 else set()
 
 KW = re.compile(r'ukrain|україн|украин|ucrain|ukrajin|ουκραν|украјин|украин|ukrayna|ukrán|oekra|ucraïn|ukraïn|úkraín|ukrai|kyiv|kiev|київ|киев|kijev|kijów|kyjev|'
                 r'zelensk|зеленськ|зеленск|selensk|zełensk|zelenski|putin|путин|путін|πούτιν|russ|росі|росси|русиј|rosj|rosji|rusi|rusk|rusya|venäj|venemaa|krievij|ρωσ|orosz|'
@@ -41,6 +45,8 @@ for r in idx:
     else:
         pick = [l for l in L if KW.search(l['title'] + ' ' + urllib.parse.unquote(l['url']))][:60]
     for l in pick:
-        out.append({'n': r['n'], 'url': l['url'], 'title': l['title'], 'time': None, 'via': 'page', 'kw': bool(KW.search(l['title'] + ' ' + urllib.parse.unquote(l['url'])))})
+        if l['url'] in SEEN: continue
+        kw = bool(KW.search(l['title'] + ' ' + urllib.parse.unquote(l['url'])))
+        out.append({'n': r['n'], 'url': l['url'], 'title': l['title'], 'time': None, 'note': 'дата/время отсутствуют', 'via': 'page', 'kw': kw, 'fetch': kw})
 for o in out:
     print(json.dumps(o, ensure_ascii=False))

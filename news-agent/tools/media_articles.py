@@ -16,11 +16,11 @@ def one(u, x=None):
         except Exception as e:
             return {'url': u, 'error': str(e)[:100]}
     title = meta(x, ['og:title', 'headline']) or ''
-    pub = meta(x, ['datePublished', 'article:published_time', 'published_time', 'og:published_time', 'DC.date', 'dcterms.date', 'date', 'pubdate', 'publish-date'])
-    if not pub:
-        m = re.search(r'<time[^>]+datetime="([^"]+)"', x)
-        pub = m.group(1) if m else None
-    mod = meta(x, ['dateModified', 'article:modified_time', 'og:updated_time'])
+    # Решение Джека 23.10: в код страницы за published/datePublished больше не лезем.
+    # Берём только дату, видимую на странице (тег <time>); нет — 'дата/время отсутствуют'.
+    m = re.search(r'<time[^>]+datetime="([^"]+)"', x)
+    pub = m.group(1) if m else 'дата/время отсутствуют'
+    mod = None
     body = re.sub(r'(?s)<script.*?</script>|<style.*?</style>', ' ', x)
     paras = [re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', p))).strip() for p in re.findall(r'<p[^>]*>(.*?)</p>', body, re.S)]
     paras = [p for p in paras if len(p) > 30]
