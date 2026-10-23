@@ -56,6 +56,19 @@ elif want_lang and (want_lang + "-orig") in auto:
     track, kind = want_lang + "-orig", "auto"
 elif not want_lang:
     orig = [k for k in auto if k.endswith("-orig")]
+    if len(orig) > 1:
+        # The video has YouTube's AI-dubbed audio tracks, each with its own "-orig" recognition.
+        # Only one is the spoken original: take the one in the title's language (the channel writes
+        # the title in the video's language), else English.
+        title = (info.get("title") or "").lower()
+        stop = {"en": r"\b(the|and|of|on|in|with|for|to)\b", "de": r"\b(und|der|die|das|mit|für|zu)\b",
+                "fr": r"\b(et|le|la|les|des|du|avec|pour)\b", "uk": r"[іїєґ]|\b(та|з|на|про)\b",
+                "ru": r"[ыэъ]|\b(и|с|на|о|по)\b", "pl": r"[ąęłńśźż]|\b(i|z|na|w|o)\b",
+                "it": r"\b(e|il|di|con|per|della)\b", "es": r"\b(y|el|los|las|con|para|del)\b"}
+        score = {l: len(re.findall(p, title)) for l, p in stop.items()}
+        best = [l for l in sorted(score, key=score.get, reverse=True) if score[l] and any(k.split("-")[0] == l for k in orig)]
+        pick = best[0] if best else "en"
+        orig = [k for k in orig if k.split("-")[0] == pick] or orig
     if orig:
         lang0 = orig[0][:-5]
         track, kind = (lang0, "manual") if lang0 in manual else (orig[0], "auto")
