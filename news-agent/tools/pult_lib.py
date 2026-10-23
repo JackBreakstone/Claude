@@ -2,22 +2,17 @@
 # Запуск: python3 pult_lib.py outdir  (из папки news-agent/output).
 # Пишет outdir/index.json (документ lib/index) и outdir/<id>-<n>.json (документы libparts/<id>-<n>, части до 150 КБ),
 # а также outdir/batch<k>.json — готовые списки записей для ArtifactData batch (до 45 записей и 900 КБ на пакет).
-import os, re, json, hashlib, sys, glob, datetime
+import os, json, hashlib, sys, glob, datetime
 S = sys.argv[1]
 os.makedirs(S, exist_ok=True)
 files = [f for f in glob.glob('runs/обзор_*.md') if '_ошибки' not in f] + glob.glob('stenogrammy/*.md')
 
 
-def key(n):
-    m = re.search(r'обзор_(\d\d)\.(\d\d)_(\d\d)\.(\d\d)\.(\d{4})', n)
-    if m: h, mi, d, mo, y = m.groups(); return f'{y}{mo}{d}{h}{mi}'
-    m = re.search(r'обзор_24_\d\d-(\d\d)\.(\d\d)\.(\d{4})', n)
-    if m: d, mo, y = m.groups(); return f'{y}{mo}{d}0900'
-    m = re.search(r'(\d{4})-(\d\d)-(\d\d)', n)
-    if m: return ''.join(m.groups()) + '0000'
-    m = re.search(r'(\d\d)\.(\d\d)\.(\d{4})', n)
-    if m: d, mo, y = m.groups(); return f'{y}{mo}{d}0000'
-    return '0'
+def saved(f):
+    # Время сохранения: первый коммит файла в git; если файл ещё не в git — время изменения на диске
+    t = os.popen(f'git log --diff-filter=A --format=%cI -- "{f}" | tail -1').read().strip()
+    return t and datetime.datetime.fromisoformat(t).astimezone(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ') or \
+        datetime.datetime.fromtimestamp(os.path.getmtime(f), datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
 idx, writes = [], []
@@ -31,8 +26,8 @@ for f in files:
     parts.append(cur)
     for i, p in enumerate(parts):
         writes.append((f'{fid}-{i}', p))
-    idx.append({'id': fid, 'name': os.path.basename(f)[:-3], 'sort': key(os.path.basename(f)), 'parts': len(parts), 'path': f})
-idx.sort(key=lambda x: x['sort'])  # хронологический порядок
+    idx.append({'id': fid, 'name': os.path.basename(f)[:-3], 'sort': saved(f), 'parts': len(parts), 'path': f})
+idx.sort(key=lambda x: x['sort'], reverse=True)  # по времени сохранения, новейшие сверху
 json.dump({'files': idx, 'updatedAt': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}, open(f'{S}/index.json', 'w'), ensure_ascii=False)
 batches, b, sz = [], [], 0
 for doc_id, md in writes:
