@@ -122,6 +122,7 @@ https://t.me/DIUkraine/9773
 https://t.me/DIUkraine/9786
 https://t.me/DIUkraine/9787
 https://t.me/DIUkraine/9795
+https://t.me/DIUkraine/9800
 https://t.me/Denys_Smyhal/13217
 https://t.me/GeneralStaffZSU/42625
 https://t.me/GeneralStaffZSU/42627
@@ -236,6 +237,10 @@ https://t.me/V_Zelenskiy_official/21520
 https://t.me/kpszsu/88706
 https://t.me/kpszsu/88757
 https://t.me/kpszsu/90340
+https://t.me/kpszsu/90407
+https://t.me/kpszsu/90408
+https://t.me/kpszsu/90409
+https://t.me/kpszsu/90410
 https://t.me/ministry_of_defense_ua/16394
 https://t.me/ministry_of_defense_ua/16395
 https://t.me/ministry_of_defense_ua/16397
@@ -601,6 +606,7 @@ https://x.com/MFAestonia/status/2112569007911874806
 https://x.com/MFAestonia/status/2112795164477390889
 https://x.com/MFAestonia/status/2113510735846207559
 https://x.com/MFAestonia/status/2113631704657305679
+https://x.com/MFAestonia/status/2114310725858369541
 https://x.com/MON_GOV_PL/status/2111667682714210410
 https://x.com/MON_GOV_PL/status/2111729925853999326
 https://x.com/MON_GOV_PL/status/2111776448956465500
@@ -712,6 +718,7 @@ https://x.com/andrii_sybiha/status/2113654321107624403
 https://x.com/andrii_sybiha/status/2113662863273550194
 https://x.com/andrii_sybiha/status/2113688924220493975
 https://x.com/donaldtusk/status/2113542365843435670
+https://x.com/donaldtusk/status/2114312435611869555
 https://x.com/edgarsrinkevics/status/2111704987327737875
 https://x.com/elinavaltonen/status/2113615200045744425
 https://x.com/elonmusk/status/2113680243051438240
@@ -754,3 +761,4 @@ https://x.com/vonderleyen/status/2112805946410045904
 https://x.com/vonderleyen/status/2112806164303950283
 https://x.com/vonderleyen/status/2113586098383262079
 https://x.com/vonderleyen/status/2113656080479756477
+https://x.com/vonderleyen/status/2114316668075671555
