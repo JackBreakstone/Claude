@@ -14,8 +14,28 @@ for part in re.split(r'[,\s;]+', spec.strip()):
     nums += range(int(a), int(b or a) + 1)
 nums = sorted(set(nums))
 
-ws = openpyxl.load_workbook(XLSX).active
+wb = openpyxl.load_workbook(XLSX)
+ws = wb['Источники']
 rows = {i - 1: r for i, r in enumerate(ws.iter_rows(min_row=2, values_only=True), start=2)}
+
+
+# Лист «Кандидаты на включение в ист.»: агент читает его наравне с «Источниками» (решение Джека 26.10).
+# Номер = 1000 + (строка - 1): первая строка данных = 1001. Ссылка вида «Google News RSS: site:домен» (или с готовым URL ленты).
+def cand_row(r):
+    _, country, name, link, typ, lang, prio = r[:7]
+    link = (link or '').strip()
+    m = re.search(r'https://news\.google\.com/rss/search\?\S+?(?=\s*$|\s+\(|\s+или)', link)
+    d = re.search(r'site:([\w.-]+)', link)
+    if not d: return None
+    site = d.group(1)
+    rss = m.group(0) if m else f'https://news.google.com/rss/search?q=site:{site}+when:2d&hl=en-US&gl=US&ceid=US:en'
+    return (None, country, name + ' (кандидат)', f'https://{site}/', typ, lang, prio, rss)
+
+
+cs = wb['Кандидаты на включение в ист.']
+for i, r in enumerate(cs.iter_rows(min_row=2, values_only=True), start=2):
+    c = cand_row(r) if r and r[3] else None
+    if c: rows[1000 + i - 1] = c
 missing = [n for n in nums if n not in rows or not rows[n][3]]
 if missing: sys.exit(f'нет таких номеров в таблице: {missing}')
 
