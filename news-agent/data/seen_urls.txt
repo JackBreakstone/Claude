@@ -220,6 +220,7 @@ https://t.me/Ukraine_MFA/10821
 https://t.me/Ukraine_MFA/10822
 https://t.me/Ukraine_MFA/10826
 https://t.me/Ukraine_MFA/10827
+https://t.me/Ukraine_MFA/10828
 https://t.me/V_Zelenskiy_official/21410
 https://t.me/V_Zelenskiy_official/21411
 https://t.me/V_Zelenskiy_official/21418
@@ -285,6 +286,7 @@ https://t.me/ministry_of_defense_ua/16426
 https://t.me/ministry_of_defense_ua/16427
 https://t.me/ministry_of_defense_ua/16450
 https://t.me/ministry_of_defense_ua/16451
+https://t.me/ministry_of_defense_ua/16453
 https://t.me/nbu_ua/4255
 https://t.me/nbu_ua/4257
 https://t.me/nbu_ua/4260
@@ -389,6 +391,7 @@ https://t.me/vasylevska96/5109
 https://t.me/verkhovnaradaukrainy/89383
 https://t.me/verkhovnaradaukrainy/89392.**
 https://t.me/verkhovnaradaukrainy/89394.**
+https://t.me/verkhovnaradaukrainy/89396
 https://t.me/yzheleznyak/20321
 https://t.me/yzheleznyak/20325
 https://t.me/yzheleznyak/20326
@@ -403,6 +406,8 @@ https://t.me/yzheleznyak/20391
 https://t.me/yzheleznyak/20392:
 https://t.me/yzheleznyak/20393
 https://t.me/yzheleznyak/20394
+https://t.me/yzheleznyak/20395
+https://t.me/yzheleznyak/20396.**
 https://t.me/zedigital/6925
 https://t.me/zedigital/6926
 https://tass.ru/mezhdunarodnaya-panorama/28235187
@@ -727,6 +732,11 @@ https://x.com/MSZ_RP/status/2112268210598805979
 https://x.com/MSZ_RP/status/2112857846123819140
 https://x.com/MSZ_RP/status/2113685418344407309
 https://x.com/MSZ_RP/status/2114373592062505352
+https://x.com/MSZ_RP/status/2114694497380495728
+https://x.com/MSZ_RP/status/2114697023806898415
+https://x.com/MSZ_RP/status/2114698147507110012
+https://x.com/MSZ_RP/status/2114699473699864947
+https://x.com/MSZ_RP/status/2114701202139017684
 https://x.com/MihaiPopsoi/status/2113657133812293667
 https://x.com/NATO/status/2112476497780826599
 https://x.com/NATO/status/2113631030578204980
@@ -824,6 +834,7 @@ https://x.com/andrii_sybiha/status/2113654321107624403
 https://x.com/andrii_sybiha/status/2113662863273550194
 https://x.com/andrii_sybiha/status/2113688924220493975
 https://x.com/andrii_sybiha/status/2114432601574502569
+https://x.com/andrii_sybiha/status/2114702024730173932
 https://x.com/bundeskanzler/status/2114668850310471799
 https://x.com/donaldtusk/status/2113542365843435670
 https://x.com/donaldtusk/status/2114312435611869555
@@ -877,6 +888,7 @@ https://x.com/sikorskiradek/status/2114412699769577607
 https://x.com/sikorskiradek/status/2114629070126473455
 https://x.com/sikorskiradek/status/2114630220468674975
 https://x.com/sikorskiradek/status/2114678972642632158
+https://x.com/vanderbellen/status/2114704006887207291
 https://x.com/vonderleyen/status/2112522794420596755
 https://x.com/vonderleyen/status/2112575421170524652
 https://x.com/vonderleyen/status/2112805946410045904
