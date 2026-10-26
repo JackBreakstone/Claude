@@ -125,6 +125,7 @@ https://t.me/DIUkraine/9786
 https://t.me/DIUkraine/9787
 https://t.me/DIUkraine/9795
 https://t.me/DIUkraine/9800
+https://t.me/DIUkraine/9802
 https://t.me/Denys_Smyhal/13217
 https://t.me/GeneralStaffZSU/42625
 https://t.me/GeneralStaffZSU/42627
@@ -156,6 +157,7 @@ https://t.me/GeneralStaffZSU/42685
 https://t.me/GeneralStaffZSU/42686
 https://t.me/GeneralStaffZSU/42687
 https://t.me/GeneralStaffZSU/42689
+https://t.me/GeneralStaffZSU/42691
 https://t.me/Koretskyi_official/857
 https://t.me/Koretskyi_official/859
 https://t.me/Koretskyi_official/866
@@ -281,6 +283,7 @@ https://t.me/robert_magyar/2921
 https://t.me/robert_magyar/2922
 https://t.me/robert_magyar/2927
 https://t.me/robert_magyar/2928
+https://t.me/robert_magyar/2929
 https://t.me/stranaua/251919
 https://t.me/stranaua/251933
 https://t.me/stranaua/251977
@@ -346,6 +349,8 @@ https://t.me/stranaua/252760
 https://t.me/stranaua/252762
 https://t.me/stranaua/252764
 https://t.me/stranaua/252771
+https://t.me/stranaua/252779
+https://t.me/stranaua/252781
 https://t.me/umerov_rustem/589
 https://t.me/umerov_rustem/590
 https://t.me/umerov_rustem/596
@@ -355,6 +360,7 @@ https://t.me/usf_army/2576
 https://t.me/usf_army/2581
 https://t.me/usf_army/2582
 https://t.me/vasylevska96/5084
+https://t.me/vasylevska96/5109
 https://t.me/verkhovnaradaukrainy/89383
 https://t.me/yzheleznyak/20321
 https://t.me/yzheleznyak/20325
@@ -556,6 +562,7 @@ https://wydarzenia.interia.pl/ukraina-rosja/news-nowa-jalta-putin-zlozyl-propozy
 https://x.com/AndrejPlenkovic/status/2111364956146810991
 https://x.com/Antonio_Tajani/status/2111502047509987489
 https://x.com/Antonio_Tajani/status/2111716001788178913
+https://x.com/Armees_Gouv/status/2114625046287135231
 https://x.com/AuswaertigesAmt/status/2113500594631516650
 https://x.com/AuswaertigesAmt/status/2113507704723619974
 https://x.com/BMeinl/status/2111488743370609060
@@ -587,6 +594,7 @@ https://x.com/DefenceU/status/2114245832392294480
 https://x.com/DefenceU/status/2114305653984415988
 https://x.com/DefenceU/status/2114328369664008369
 https://x.com/DefenceU/status/2114367672708133058
+https://x.com/DefenceU/status/2114615066775650608
 https://x.com/Defensagob/status/2112494466619584860
 https://x.com/DowOperSZ/status/2111667303255261396
 https://x.com/DowOperSZ/status/2111669170513355078
@@ -610,6 +618,7 @@ https://x.com/DowOperSZ/status/2113722980987732240
 https://x.com/EP_President/status/2114602451684798897
 https://x.com/EUCouncil/status/2112076285312909515
 https://x.com/EUCouncil/status/2112567069468242320
+https://x.com/Europarl_EN/status/2114623526078734723
 https://x.com/FinGovernment/status/2112064739677540525
 https://x.com/FinGovernment/status/2112093165461377083
 https://x.com/FinGovernment/status/2112844889918759349
@@ -640,6 +649,7 @@ https://x.com/Latvian_MFA/status/2113636836325179468
 https://x.com/Latvian_MFA/status/2114205560295829931
 https://x.com/LithuaniaMFA/status/2112579249769152675
 https://x.com/LithuaniaMFA/status/2113525275824910429
+https://x.com/LithuaniaMFA/status/2114618649961259182
 https://x.com/MAECgob/status/2112525555861987438
 https://x.com/MAERomania/status/2111497346928230507
 https://x.com/MFA_Ukraine/status/2113621061564538918
@@ -688,6 +698,7 @@ https://x.com/NicusorDanRO/status/2113578481418117564
 https://x.com/NicusorDanRO/status/2113665552904544367
 https://x.com/NicusorDanRO/status/2113667103408410904
 https://x.com/NicusorDanRO/status/2114348324748681711
+https://x.com/NicusorDanRO/status/2114626899892682911
 https://x.com/NorwayMFA/status/2111878974943138150
 https://x.com/PetteriOrpo/status/2112552780322021789
 https://x.com/PremierRP/status/2112509942611452004
@@ -815,6 +826,7 @@ https://x.com/sikorskiradek/status/2114384839981871451
 https://x.com/sikorskiradek/status/2114399965095059844
 https://x.com/sikorskiradek/status/2114412300182675742
 https://x.com/sikorskiradek/status/2114412699769577607
+https://x.com/sikorskiradek/status/2114629070126473455
 https://x.com/vonderleyen/status/2112522794420596755
 https://x.com/vonderleyen/status/2112575421170524652
 https://x.com/vonderleyen/status/2112805946410045904
