@@ -25,6 +25,7 @@ https://interfax.com.ua/news/economic/1222656.html
 https://interfax.com.ua/news/economic/1225312.html
 https://interfax.com.ua/news/economic/1225360.html
 https://interfax.com.ua/news/economic/1225404.html
+https://interfax.com.ua/news/economic/1226213.html
 https://interfax.com.ua/news/general/1221837.html
 https://interfax.com.ua/news/general/1221878.html
 https://interfax.com.ua/news/general/1221880.html
@@ -48,6 +49,7 @@ https://interfax.com.ua/news/general/1225298.html
 https://interfax.com.ua/news/general/1225349.html
 https://interfax.com.ua/news/general/1225480.html
 https://interfax.com.ua/news/general/1225506.html
+https://interfax.com.ua/news/general/1226225.html
 https://interfax.com.ua/news/political/1221893.html
 https://interfax.com.ua/news/political/1221894.html
 https://interfax.com.ua/news/political/1221905.html
@@ -56,6 +58,8 @@ https://interfax.com.ua/news/political/1223029.html
 https://interfax.com.ua/news/political/1223921.html
 https://interfax.com.ua/news/political/1225205.html
 https://interfax.com.ua/news/political/1225206.html
+https://interfax.com.ua/news/political/1226221.html
+https://interfax.com.ua/news/political/1226229.html
 https://interfax.com.ua/news/telecom/1225237.html
 https://kormany.hu/hirek/magyar-peter-otvenhat-hosei-a-szabad-magyarorszagert-adtak-eletuket
 https://lenta.ru/news/2026/10/17/evropeyskaya-strana-otkazalas-uchastvovat-v-novom-kredite-dlya-ukrainy/
@@ -114,11 +118,23 @@ https://ria.ru/20261024/zelenskij-2126671444.html
 https://ria.ru/20261025/rossija-2126853112.html
 https://ria.ru/20261025/salvini-2126926568.html
 https://ria.ru/20261026/aleshki-2127043349.html
+https://ria.ru/20261026/evropa-2127111167.html
+https://ria.ru/20261026/falkov-2127098874.html
+https://ria.ru/20261026/falkov-2127103460.html
+https://ria.ru/20261026/falkov-2127109367.html
+https://ria.ru/20261026/knaysl-2127103037.html
+https://ria.ru/20261026/knaysl-2127103616.html
 https://ria.ru/20261026/kreml-2127044159.html
+https://ria.ru/20261026/mid-2127097837.html
 https://ria.ru/20261026/obsuzhdenie-2127043019.html
+https://ria.ru/20261026/orban-2127108265.html
+https://ria.ru/20261026/pentagon-2127116603.html
 https://ria.ru/20261026/peregovory-2127041745.html
 https://ria.ru/20261026/peskov-2127043501.html
+https://ria.ru/20261026/rf-2127099522.html
 https://ria.ru/20261026/rossija-2127043187.html
+https://ria.ru/20261026/rossija-2127101285.html
+https://ria.ru/20261026/serbiya-2127098517.html
 https://ria.ru/20261026/ukraina-2127041347.html
 https://ria.ru/20261026/ukraina-2127047698.html
 https://ria.ru/20261026/vuchich-2127041222.html
@@ -433,6 +449,7 @@ https://tass.ru/mezhdunarodnaya-panorama/28246197
 https://tass.ru/mezhdunarodnaya-panorama/28247887
 https://tass.ru/mezhdunarodnaya-panorama/28247947
 https://tass.ru/mezhdunarodnaya-panorama/28248587
+https://tass.ru/mezhdunarodnaya-panorama/28254877
 https://tass.ru/politika/28246071
 https://tass.ru/politika/28253729
 https://tass.ru/politika/28253785
@@ -447,6 +464,7 @@ https://wiadomosci.wp.pl/tusk-ostrzega-przed-eskalacja-jeszcze-przed-wigilia-734
 https://www.15min.lt/naujiena/aktualu/lietuva/bandyta-padegti-lietuvos-imone-kurioje-saugoma-starlink-rysio-iranga-56-2787250
 https://www.aljazeera.com/news/2026/10/23/russia-ukraine-talks-planned-for-november-in-uae-kremlin
 https://www.aljazeera.com/news/2026/10/23/white-house-says-melania-trump-secured-a-ceasefire-in-ukraines-oleshky
+https://www.ansa.it/english/news/politics/2026/10/26/new-aid-package-for-kyiv-ready-says-tajani-responding-to-salvini_3de2a114-92ee-4204-8041-8985f4f0f2a6.html
 https://www.bbc.co.uk/news/articles/cmj47yx572z5o
 https://www.bbc.co.uk/news/articles/cq74pjpmx0e8o
 https://www.bbc.com/news/articles/c64g18ljjd8do
@@ -512,6 +530,7 @@ https://www.rbc.ua/rus/news/balotuvatimusya-prezidenti-razi-provedennya-17923449
 https://www.rbc.ua/rus/news/cherez-viynu-kordonom-opinilisya-9-5-milyona-1792783290.html
 https://www.rbc.ua/rus/news/diyi-ssha-shozhi-sprobu-zmusiti-ukrayinu-1792355667.html
 https://www.rbc.ua/rus/news/evropa-vzhe-pratsyue-analogom-starlink-zelenskiy-1792265073.html
+https://www.rbc.ua/rus/news/frantsiya-rozshirit-yadernu-parasolku-evropoyu-1793026926.html
 https://www.rbc.ua/rus/news/kitay-mae-dostatniy-vpliv-rf-shchob-sponukati-1792791950.html
 https://www.rbc.ua/rus/news/madyar-ogolosiv-svoe-rishennya-shchodo-tranzitu-1792254171.html
 https://www.rbc.ua/rus/news/ministr-oboroni-italiyi-zayaviv-shcho-ukrayina-1792321229.html
@@ -547,6 +566,8 @@ https://www.regjeringen.no/en/whats-new/norge-gir-750-millioner-kroner-til-gjeno
 https://www.respublika.lt/lt/naujienos/lietuva/lietuvos_politika/su-estijos-prezidente-susitikes-nauseda-turime-ieskoti-galimybiu-vykdyti-bendrus-isigijimus/
 https://www.rmf24.pl/fakty/polityka/news-uprzedzalem-zelenskiego-premier-tusk-skomentowal-decyzje-lwo,nIdn,1022797
 https://www.rmf24.pl/fakty/polska/news-rosyjska-eskalacja-jeszcze-przed-wigilia-tusk-mowil-o-granic,nIdn,1022269
+https://www.rmf24.pl/fakty/polska/news-ustalenia-rmf-fm-polska-nie-chce-by-rolnicy-ponosili-konsekw,nIdn,1023463.**
+https://www.rmf24.pl/regiony/rzeszow/news-przemysl-wstrzymuje-wspolprace-ze-lwowem-to-poklosie-skandal,nIdn,1023456
 https://www.spiegel.de/ausland/oesterreich-weist-vier-russische-diplomaten-aus-a-0011721c-7b2c-401d-a7be-83905387a418
 https://www.spiegel.de/ausland/ukraine-russland-krieg-handelsschiff-vor-rumaenien-sinkt-nach-drohnentreffer-a-8077ad6b-a8d6-4cc4-9b71-85346cc34db2
 https://www.spiegel.de/ausland/urkaine-wolodymyr-selenskyj-beklagt-anhaltende-drosselung-von-starlink-in-der-ukraine-a-8e43cbbd-11bc-4a8a-a33c-1a6a24b6e981
@@ -575,6 +596,7 @@ https://www.ukrinform.ua/rubric-economy/4177449-v-ukraini-moze-buti-svoa-sistema
 https://www.ukrinform.ua/rubric-economy/4177490-koreckij-doruciv-usim-centralnim-organam-vladi-terminovo-posiliti-kiberbezpeku.html
 https://www.ukrinform.ua/rubric-economy/4177578-urad-finalizuvav-zmini-do-sistemi-bronuvanna-koreckij-rozpoviv-detali.html
 https://www.ukrinform.ua/rubric-economy/4177584-barro-nazvav-neprijnatnimi-ataki-v-cornomu-mori-aki-zrivaut-eksport-ukrainskogo-zerna.html
+https://www.ukrinform.ua/rubric-economy/4178330-ukraina-zaproponuvala-moldovi-zberegti-znizku-na-tranzit-zalizniceu-u-2027-roci.html
 https://www.ukrinform.ua/rubric-polytics/4175427-zelenskij-vidreaguvav-na-risenna-trampa-ce-lise-persij-krok-znatta-sankcij-prodovzitsa.html
 https://www.ukrinform.ua/rubric-polytics/4175432-ukraina-ta-ssa-prodovzuut-kontaktuvati-na-rivni-peregovornoi-grupi-zelenskij.html
 https://www.ukrinform.ua/rubric-polytics/4175440-zelenskij-maemo-informaciu-so-rosia-cerez-deakih-partneriv-sprobue-povernuti-zamorozeni-aktivi.html
@@ -591,10 +613,13 @@ https://www.ukrinform.ua/rubric-polytics/4177590-premer-rumunii-obgovoriv-iz-kor
 https://www.ukrinform.ua/rubric-polytics/4177639-zelenskij-zaklikav-ssa-buti-poslidovnimi-v-sankcijnij-politici-sodo-rosii.html
 https://www.ukrinform.ua/rubric-polytics/4177642-karni-situacia-zi-starlink-v-ukraini-pidkreslue-riziki-zaleznosti-vid-amerikanskih-tehnologij.html
 https://www.ukrinform.ua/rubric-polytics/4177646-zelenskij-vvazae-so-kitaj-mae-dostatnij-vpliv-na-rosiu-abi-sponukati-ii-do-pripinenna-vijni
+https://www.ukrinform.ua/rubric-polytics/4178299-italia-pidgotuvala-novij-paket-vijskovoi-dopomogi-dla-ukraini-taani.html
+https://www.ukrinform.ua/rubric-polytics/4178339-koreckij-ocikuemo-so-ukraina-ta-moldova-integruutsa-do-es-razom.html
 https://www.ukrinform.ua/rubric-regions/4177577-u-moldovi-nepodalik-zitlovogo-budinku-upav-dron.html
 https://www.ukrinform.ua/rubric-society/4177438-bila-rumunii-tone-komercijne-sudno-z-ukrainskimi-morakami-ne-v
 https://www.ukrinform.ua/rubric-society/4177480-ukraina-povernula-z-rosijskogo-polonu-se-270-vijskovih.html
 https://www.ukrinform.ua/rubric-society/4177561-vnaslidok-zatoplenna-sudna-poblizu-konstanci-zaginuv-ukrainskij-morak-mzs.html
+https://www.ukrinform.ua/rubric-society/4178336-moldova-gotova-zapustiti-spilnij-kontrol-se-na-dvoh-punktah-propusku-z-ukrainou.html
 https://www.ukrinform.ua/rubric-sports/4177539-prorosijski-funkcioneri-vtracaut-vpliv-u-svitovomu-sporti-bidnij.html
 https://www.ukrinform.ua/rubric-world/4175383-ministr-oboroni-italii-nazvav-pomilkou-mozlive-obmezenna-ssa-vijskovoi-dopomogi-ukraini.html
 https://www.ukrinform.ua/rubric-world/4175412-britanski-francuzki-ta-nimecki-vijskovi-vidpracuut-u-polsi-scenarij-rozgortanna-sil-v-ukraini-pisla-vijni.html
