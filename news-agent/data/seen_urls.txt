@@ -58,6 +58,14 @@ https://interfax.com.ua/news/general/1226354.html
 https://interfax.com.ua/news/general/1226358.html
 https://interfax.com.ua/news/general/1226382.html
 https://interfax.com.ua/news/general/1226401.html
+https://interfax.com.ua/news/general/1227109.html
+https://interfax.com.ua/news/general/1227114.html
+https://interfax.com.ua/news/general/1227122.html
+https://interfax.com.ua/news/general/1227123.html
+https://interfax.com.ua/news/general/1227126.html
+https://interfax.com.ua/news/general/1227137.html
+https://interfax.com.ua/news/general/1227143.html
+https://interfax.com.ua/news/general/1227146.html
 https://interfax.com.ua/news/political/1221893.html
 https://interfax.com.ua/news/political/1221894.html
 https://interfax.com.ua/news/political/1221905.html
@@ -70,6 +78,7 @@ https://interfax.com.ua/news/political/1226221.html
 https://interfax.com.ua/news/political/1226229.html
 https://interfax.com.ua/news/political/1226321.html
 https://interfax.com.ua/news/political/1226337.html
+https://interfax.com.ua/news/political/1227136.html
 https://interfax.com.ua/news/telecom/1225237.html
 https://kormany.hu/hirek/magyar-peter-otvenhat-hosei-a-szabad-magyarorszagert-adtak-eletuket
 https://lenta.ru/news/2026/10/17/evropeyskaya-strana-otkazalas-uchastvovat-v-novom-kredite-dlya-ukrainy/
@@ -181,6 +190,7 @@ https://t.me/DIUkraine/9795
 https://t.me/DIUkraine/9800
 https://t.me/DIUkraine/9802
 https://t.me/DIUkraine/9811
+https://t.me/DIUkraine/9837
 https://t.me/Denys_Smyhal/13217
 https://t.me/Denys_Smyhal/13223
 https://t.me/Denys_Smyhal/13224
@@ -218,6 +228,7 @@ https://t.me/GeneralStaffZSU/42691
 https://t.me/GeneralStaffZSU/42692
 https://t.me/GeneralStaffZSU/42695
 https://t.me/GeneralStaffZSU/42700
+https://t.me/GeneralStaffZSU/42719
 https://t.me/Koretskyi_official/857
 https://t.me/Koretskyi_official/859
 https://t.me/Koretskyi_official/866
@@ -285,6 +296,14 @@ https://t.me/Ukraine_MFA/10833
 https://t.me/Ukraine_MFA/10834
 https://t.me/Ukraine_MFA/10835
 https://t.me/Ukraine_MFA/10836
+https://t.me/Ukraine_MFA/10858
+https://t.me/Ukraine_MFA/10859
+https://t.me/Ukraine_MFA/10860
+https://t.me/Ukraine_MFA/10861
+https://t.me/Ukraine_MFA/10862
+https://t.me/Ukraine_MFA/10863
+https://t.me/Ukraine_MFA/10864
+https://t.me/Ukraine_MFA/10865
 https://t.me/V_Zelenskiy_official/21410
 https://t.me/V_Zelenskiy_official/21411
 https://t.me/V_Zelenskiy_official/21418
@@ -464,6 +483,8 @@ https://t.me/stranaua/252875
 https://t.me/stranaua/252876
 https://t.me/stranaua/252880
 https://t.me/stranaua/252890
+https://t.me/stranaua/252982
+https://t.me/stranaua/252989
 https://t.me/umerov_rustem/589
 https://t.me/umerov_rustem/590
 https://t.me/umerov_rustem/596
@@ -519,6 +540,7 @@ https://tass.ru/politika/28253785
 https://tass.ru/politika/28253801
 https://telex.hu/kulfold/2026/10/17/magyar-peter-volodimir-zelenszkij-gabonaszallitas-segitsegkeres-szomszed-orszagok
 https://tvn24.pl/polska/donald-tusk-jeszcze-przed-wigilia-mozna-sie-spodziewac-eskalacji-ze-strony-rosji-st9291623
+https://um.fi/current-affairs/-/asset_publisher/gc654PySnjTX/content/ulkoministeri-valtonen-tapaa-tanskan-ulkoministeri-rasmussenin-helsingissa/35732
 https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-current-situation-in-ukraine-un-peacekeeping-operation-unifil-sanctions-imposed-on-the-icc-and-artificial-intelligence-in-foreign-policy
 https://valtioneuvosto.fi/en/-/prime-minister-orpo-the-eu-s-new-arctic-strategy-is-a-significant-outcome-for-finland
 https://vesti.az/v-mire/kosta-sozovet-vneocerednoi-sammit-es-po-oborone-i-ekonomike-622145
@@ -608,6 +630,7 @@ https://www.rbc.ua/rus/news/cherez-viynu-kordonom-opinilisya-9-5-milyona-1792783
 https://www.rbc.ua/rus/news/diyi-ssha-shozhi-sprobu-zmusiti-ukrayinu-1792355667.html
 https://www.rbc.ua/rus/news/evropa-vzhe-pratsyue-analogom-starlink-zelenskiy-1792265073.html
 https://www.rbc.ua/rus/news/frantsiya-rozshirit-yadernu-parasolku-evropoyu-1793026926.html
+https://www.rbc.ua/rus/news/home-alone-zelenskiy-rozpoviv-k-viyna-blizkomu-1793172882.html
 https://www.rbc.ua/rus/news/kitay-mae-dostatniy-vpliv-rf-shchob-sponukati-1792791950.html
 https://www.rbc.ua/rus/news/madyar-ogolosiv-svoe-rishennya-shchodo-tranzitu-1792254171.html
 https://www.rbc.ua/rus/news/meloni-doriknula-svoemu-vitseprem-eru-vimogu-1793059496.html
@@ -637,10 +660,12 @@ https://www.rbc.ua/rus/news/vitkoff-i-kushner-prosili-zelenskogo-vidnoviti-17922
 https://www.rbc.ua/rus/news/viyna-ukrayini-naspravdi-stosuetsya-lishe-1792784976.html
 https://www.rbc.ua/rus/news/vtrati-biznesu-cherez-ataki-rf-mozhut-syagnut-1793025466.html
 https://www.rbc.ua/rus/news/zelenskiy-gotoviy-zamorozhennya-viyni-liniyi-1792582336.html
+https://www.rbc.ua/rus/news/zelenskiy-klichko-spriymae-rozmovi-posilennya-1793172171.html
 https://www.rbc.ua/rus/news/zelenskiy-obgovoriv-mirni-peremovini-iz-poslantsyami-1792767119.html
 https://www.rbc.ua/rus/news/zelenskiy-pidtverdiv-shcho-obmezhennya-starlink-1792770775.html
 https://www.rbc.ua/rus/news/zelenskiy-poyasniv-k-rf-zapalnuvala-pozbaviti-1792789700.html
 https://www.rbc.ua/rus/news/zelenskiy-vidreaguvav-sprobi-rosiyi-rozmoroziti-1792255772.html
+https://www.rbc.ua/rus/news/zelenskiy-vidreaguvav-vimogi-rf-shchodo-vidkatu-1793172372.html
 https://www.rbc.ua/rus/news/zelenskiy-zaklikav-senatoriv-natisnuti-trampa-1792450507.html
 https://www.regeringen.se/pressmeddelanden/2026/10/sveriges-bidrag-till-natos-avskrackning-och-forsvar-under-2027/
 https://www.regjeringen.no/en/whats-new/norge-gir-750-millioner-kroner-til-gjenoppbygging-og-tjenester-til-befolkningen-i-ukraina/id3177355/
@@ -648,6 +673,7 @@ https://www.respublika.lt/lt/naujienos/lietuva/lietuvos_politika/su-estijos-prez
 https://www.rmf24.pl/fakty/polityka/news-uprzedzalem-zelenskiego-premier-tusk-skomentowal-decyzje-lwo,nIdn,1022797
 https://www.rmf24.pl/fakty/polska/news-rosyjska-eskalacja-jeszcze-przed-wigilia-tusk-mowil-o-granic,nIdn,1022269
 https://www.rmf24.pl/fakty/polska/news-ustalenia-rmf-fm-polska-nie-chce-by-rolnicy-ponosili-konsekw,nIdn,1023463.**
+https://www.rmf24.pl/fakty/swiat/news-finlandia-tlumaczy-sie-z-rozmowy-z-putinem-nie-dazymy-do-rol,nIdn,1023683
 https://www.rmf24.pl/regiony/rzeszow/news-przemysl-wstrzymuje-wspolprace-ze-lwowem-to-poklosie-skandal,nIdn,1023456
 https://www.rp.pl/komentarze/art45396951-michal-szuldrzynski-konrad-berkowicz-uderza-w-wolodymyra-zelenskiego-a-za-kulisami-toczy-sie-skomplikowana-gra.**
 https://www.rp.pl/publicystyka/art45396541-jerzy-surdykowski-zdradzona-ukraina-bohater-spod-monte-cassino-ostrzega.**
@@ -679,6 +705,7 @@ https://www.ukrinform.ua/rubric-ato/4177462-bilorus-prodovzue-dopomagati-rf-retr
 https://www.ukrinform.ua/rubric-ato/4177650-rosia-vze-vede-gibridnu-vijnu-proti-evropi-abi-poslabiti-dopomogu-ukraini-zelenskij.html
 https://www.ukrinform.ua/rubric-ato/4178433-zelenskij-pisla-rosijskogo-udaru-po-kievu-stucni-atrimki-ppo-dla-u
 https://www.ukrinform.ua/rubric-ato/4178453-lubinec-ogolosiv-pro-pocatok-rezimu-tisi-v-rajoni-olesok.html
+https://www.ukrinform.ua/rubric-ato/4178826-cogoric-ukraina-otrimue-v-serednomu-na-misac-lise-12-raket-do-patriot-zelenskij.html
 https://www.ukrinform.ua/rubric-economy/4175477-madar-zaaviv-so-ne-proti-tranzitu-ukrainskogo-zerna-cerez-ugorsinu.html
 https://www.ukrinform.ua/rubric-economy/4177449-v-ukraini-moze-buti-svoa-sistema-suputnikovogo-zvazku-dopomozut-kompanii-iceye-ta-nokia.html
 https://www.ukrinform.ua/rubric-economy/4177490-koreckij-doruciv-usim-centralnim-organam-vladi-terminovo-posiliti-kiberbezpeku.html
@@ -711,6 +738,10 @@ https://www.ukrinform.ua/rubric-polytics/4178353-kacka-ukraina-zberigae-dosit-dr
 https://www.ukrinform.ua/rubric-polytics/4178371-niderlandi-vidpovili-na-notu-rf-cerez-slova-pro-voroga-pidtrimka-ukraini-ne-zminitsa.html
 https://www.ukrinform.ua/rubric-polytics/4178383-moldova-hoce-priskoriti-energeticnu-spivpracu-z-ukrainou-tofan.html
 https://www.ukrinform.ua/rubric-polytics/4178398-zelenskij-i-prezidentka-estonii-obgovorili-dosagnenna-miru-v-ukraini.html
+https://www.ukrinform.ua/rubric-polytics/4178829-zustric-v-abudabi-zalezit-vid-amerikanskoi-storoni-zelenskij.html
+https://www.ukrinform.ua/rubric-polytics/4178831-prezident-pro-kandidaturi-posliv-ukraini-u-ssa-palisa-buv-bi-horosim-poslom-ale-ne-hoce.html
+https://www.ukrinform.ua/rubric-polytics/4178832-zelenskij-e-vidcutta-so-rosia-serjozno-nalastovana-na-zustric-v-abudabi.html
+https://www.ukrinform.ua/rubric-polytics/4178844-vazliva-ucast-evropi-zelenskij-nazvav-mozlivi-formati-garantij-bezpeki-dla-ukraini.html
 https://www.ukrinform.ua/rubric-regions/4177577-u-moldovi-nepodalik-zitlovogo-budinku-upav-dron.html
 https://www.ukrinform.ua/rubric-regions/4178478-u-kiev
 https://www.ukrinform.ua/rubric-society/4177438-bila-rumunii-tone-komercijne-sudno-z-ukrainskimi-morakami-ne-v
@@ -853,6 +884,7 @@ https://x.com/Latvian_MFA/status/2114818221106962796
 https://x.com/LithuaniaMFA/status/2112579249769152675
 https://x.com/LithuaniaMFA/status/2113525275824910429
 https://x.com/LithuaniaMFA/status/2114618649961259182
+https://x.com/LithuaniaMFA/status/2115325518379958711
 https://x.com/MAECgob/status/2112525555861987438
 https://x.com/MAERomania/status/2111497346928230507
 https://x.com/MFABulgaria/status/2114647682127986835
@@ -863,6 +895,7 @@ https://x.com/MFAestonia/status/2113510735846207559
 https://x.com/MFAestonia/status/2113631704657305679
 https://x.com/MFAestonia/status/2114310725858369541
 https://x.com/MFAestonia/status/2114734758546534683
+https://x.com/MFAestonia/status/2115347404278968416
 https://x.com/MON_GOV_PL/status/2111667682714210410
 https://x.com/MON_GOV_PL/status/2111729925853999326
 https://x.com/MON_GOV_PL/status/2111776448956465500
@@ -922,10 +955,12 @@ https://x.com/SwedishPM/status/2114668153359761530
 https://x.com/Tsahkna/status/2111706100341108838
 https://x.com/Tsahkna/status/2112160754346410050
 https://x.com/Tsahkna/status/2112568311997145168
+https://x.com/Tsahkna/status/2115060353671250021
 https://x.com/Ulkoministerio/status/2113512613376118944
 https://x.com/Ulkoministerio/status/2114726261885190242
 https://x.com/Ulkoministerio/status/2114726495180501185
 https://x.com/Ulkoministerio/status/2114727259919753631
+https://x.com/Ulkoministerio/status/2115323401770250510
 https://x.com/YlleMadise/status/2114752271703478620
 https://x.com/ZelenskyyUa/status/2111381981275500925
 https://x.com/ZelenskyyUa/status/2111457289483780290
@@ -980,6 +1015,9 @@ https://x.com/alexstubb/status/2112894071232467121
 https://x.com/alexstubb/status/2112894327877771511
 https://x.com/alexstubb/status/2112894770032849396
 https://x.com/alexstubb/status/2114745194289529343
+https://x.com/alexstubb/status/2115337200317677731
+https://x.com/alexstubb/status/2115337464927662563
+https://x.com/alexstubb/status/2115337633563840706
 https://x.com/andrii_sybiha/status/2111401565240131745
 https://x.com/andrii_sybiha/status/2111445687611052329
 https://x.com/andrii_sybiha/status/2111515173760483557
@@ -1073,3 +1111,4 @@ https://x.com/vonderleyen/status/2113586098383262079
 https://x.com/vonderleyen/status/2113656080479756477
 https://x.com/vonderleyen/status/2114316668075671555
 https://x.com/vonderleyen/status/2114483453404045768
+https://x.com/vseviov/status/2115321784211738675
