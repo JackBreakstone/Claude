@@ -4,4 +4,9 @@
 
 # Сырые данные прогонов (большие, остаются локально) и кэш Python
 news-agent/output/runs/raw_*/
+news-agent/output/work/
 __pycache__/
+*.py[cod]
+
+# Секреты. Пример переменных — в .env.example, сам .env не коммитить.
+.env
