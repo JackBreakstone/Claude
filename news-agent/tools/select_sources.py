@@ -3,7 +3,7 @@
 # Пишет outdir/sources.json (все), web_sources.json (сайты, kind=web), x.txt и tg.txt (имена аккаунтов).
 import sys, os, re, json, openpyxl
 
-XLSX = os.path.join(os.path.dirname(__file__), '..', 'data', 'Источники_новостного_агента_final.xlsx')
+XLSX = os.path.join(os.path.dirname(__file__), '..', 'data', 'Источники_новостного_агента_final_a1.xlsx')
 spec, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 

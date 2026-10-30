@@ -2,6 +2,15 @@
 # Ключ — подпись лица для отчёта; значение — регулярное выражение по основам фамилии.
 import re
 P = {
+ 'Мартин (Ирландия)': r'miche[aá]l martin|міхол мартін|михол мартин|михэл мартин|taoiseach',
+ 'Король Бельгии Филипп': r'king philippe|roi philippe|koning filip|король филипп|король філіпп',
+ 'Король Карл III': r'king charles|король карл iii|король карл iii',
+ 'Король Фредерик X': r'king frederik|kong frederik|король фредерик',
+ 'Король Фелипе VI': r'king felipe|rey felipe|король фелипе|король феліпе',
+ 'Великий герцог Гийом': r'grand duke guillaume|großherzog guillaume|великий герцог гийом',
+ 'Король Виллем-Александр': r'king willem-alexander|koning willem-alexander|король виллем-александр',
+ 'Король Хокон VIII': r'king haakon|kong haakon|король хокон',
+ 'Король Карл XVI Густав': r'king carl xvi|kung carl xvi|король карл xvi',
  'фон дер Ляйен': r'von der leyen|фон дер ляйен|фон дер ляєн|von der Leyenová',
  'Кошта': r'ant[oó]nio costa|антоніу кошт|антониу кошт|(?-i:\bCosta\b)|(?-i:\bКошт[аиуо]\b)',
  'Каллас': r'kallas|каллас',
