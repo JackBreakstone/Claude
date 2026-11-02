@@ -8,8 +8,10 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -38,15 +40,14 @@ def compress_nums(nums: list[int]) -> str:
     return ",".join(parts)
 
 
-def priority_numbers(priority: str = "1") -> list[int]:
+def all_numbers() -> list[int]:
     wb = load_workbook(XLSX, read_only=True, data_only=True)
     ws = wb.active
     found = []
     for row in ws.iter_rows(min_row=2, values_only=True):
         if not row or row[0] is None or not row[3]:
             continue
-        if str(row[6]).strip() == str(priority):
-            found.append(int(row[0]))
+        found.append(int(row[0]))
     return found
 
 
@@ -134,7 +135,7 @@ def collect(
     raw = work / "raw"
     raw.mkdir(exist_ok=True)
     errors: list[str] = []
-    spec = sources_spec.strip() if sources_spec else compress_nums(priority_numbers("1"))
+    spec = sources_spec.strip() if sources_spec else compress_nums(all_numbers())
     if not spec:
         raise RuntimeError("В таблице источников некого собирать")
 
@@ -203,13 +204,19 @@ def collect(
         handles = [h.strip() for h in tg_file.read_text(encoding="utf-8").splitlines() if h.strip()]
         tg_dir = raw / "tg"
         tg_dir.mkdir(exist_ok=True)
-        for handle in handles:
-            proc = _run(
+        log(f"Telegram: {len(handles)} каналов, по 6 сразу")
+
+        def one_tg(handle: str):
+            return handle, _run(
                 [sys.executable, str(TOOLS / "tg_channel.py"), handle, cutoff],
                 cwd=TOOLS,
-                timeout=90,
+                timeout=40,
                 log=log,
             )
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            tg_done = list(pool.map(one_tg, handles))
+        for handle, proc in tg_done:
             if proc.returncode != 0 or not proc.stdout.strip():
                 errors.append(f"Telegram {handle}: не прочитан")
                 continue
@@ -243,13 +250,20 @@ def collect(
         x_file = raw / "x.txt"
         handles = [h.strip() for h in x_file.read_text(encoding="utf-8").splitlines() if h.strip()] if x_file.is_file() else []
         if handles:
-            for handle in handles:
-                proc = _run(
+            log(f"X: {len(handles)} аккаунтов, по 4 сразу, скрипт прежний")
+            (raw / "x").mkdir(exist_ok=True)
+
+            def one_x(handle: str):
+                return handle, _run(
                     ["node", str(TOOLS / "x_feed.js"), handle],
                     cwd=TOOLS,
-                    timeout=45,
+                    timeout=40,
                     log=log,
                 )
+
+            with ThreadPoolExecutor(max_workers=4) as pool:
+                x_done = list(pool.map(one_x, handles))
+            for handle, proc in x_done:
                 if proc.returncode != 0 or not proc.stdout.strip():
                     errors.append(f"X @{handle}: не прочитан (скрипт x_feed.js без изменений)")
                     continue
@@ -285,7 +299,83 @@ def collect(
     else:
         log("X в этом запуске пропущен")
 
-    # Сначала попадания по словам об Украине, затем остальные внутри периода.
-    candidates.sort(key=lambda c: (not c.get("keyword"), c.get("time") or ""), reverse=False)
+    candidates.sort(key=lambda c: c.get("time") or "")
     log(f"кандидатов за период: {len(candidates)}")
     return {"candidates": candidates, "errors": errors, "sources": len(sources)}
+
+
+HEADER = re.compile(
+    r"Обзор \[(\d{2}:\d{2}); (\d{2})\.(\d{2})\.(\d{4}) - (\d{2}:\d{2}); (\d{2})\.(\d{2})\.(\d{4})\]"
+)
+
+
+def period_end_from_text(text: str) -> datetime | None:
+    match = HEADER.search(text or "")
+    if not match:
+        return None
+    hhmm, dd, mo, yy = match.group(5), match.group(6), match.group(7), match.group(8)
+    return datetime.strptime(f"{yy}-{mo}-{dd} {hhmm}", "%Y-%m-%d %H:%M").replace(tzinfo=MSK)
+
+
+def persons_brief() -> str:
+    path = AGENT / "data" / "Справочник_персон_final_a1.xlsx"
+    wb = load_workbook(path, read_only=True, data_only=True)
+    lines = []
+    ws = wb["Персоны"]
+    for row in ws.iter_rows(min_row=2, values_only=True):
+        if not row or not row[4]:
+            continue
+        lines.append(f"{row[4]} — {row[2]}, {row[1]}, ранг {row[6]}")
+    extra = []
+    if "Особые случаи" in wb.sheetnames:
+        for row in wb["Особые случаи"].iter_rows(min_row=2, values_only=True):
+            if row and row[1] and row[2]:
+                extra.append(f"{row[1]}: {row[2]}")
+    text = "Справочник персон:\n" + "\n".join(lines)
+    if extra:
+        text += "\nОсобые случаи:\n" + "\n".join(extra)
+    return text
+
+
+def topics_brief() -> str:
+    path = AGENT / "data" / "Темы для отбора_a1.docx"
+    import zipfile
+    from xml.etree import ElementTree as ET
+
+    ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+    root = ET.fromstring(zipfile.ZipFile(path).read("word/document.xml"))
+    parts = []
+    for p in root.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}p"):
+        line = "".join(t.text or "" for t in p.iter("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}t")).strip()
+        if line:
+            parts.append(line)
+    return "Темы для отбора:\n" + "\n".join(parts)[:12000]
+
+
+def google_news(query: str, limit: int = 5) -> list[dict]:
+    """Заголовки Google News. Без браузера."""
+    import html as html_lib
+    import urllib.parse
+    import urllib.request
+
+    q = urllib.parse.urlencode({"q": query, "hl": "ru", "gl": "RU", "ceid": "RU:ru"})
+    req = urllib.request.Request(
+        "https://news.google.com/rss/search?" + q,
+        headers={"User-Agent": "Mozilla/5.0"},
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        raw = resp.read().decode("utf-8", "ignore")
+    found = []
+    for item in re.findall(r"(?s)<item>.*?</item>", raw):
+        title = re.search(r"<title>(.*?)</title>", item)
+        link = re.search(r"<link>(.*?)</link>", item)
+        if not title or not link:
+            continue
+        found.append({
+            "title": html_lib.unescape(re.sub(r"<.*?>", "", title.group(1))),
+            "url": html_lib.unescape(link.group(1)),
+        })
+        if len(found) >= limit:
+            break
+    return found
+
