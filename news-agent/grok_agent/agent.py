@@ -12,15 +12,26 @@ _NEWS = Path(__file__).resolve().parents[1]
 if str(_NEWS) not in sys.path:
     sys.path.insert(0, str(_NEWS))
 
-from grok_agent.collect import AGENT, MSK, TOOLS, collect, file_stamp, fmt_period, parse_msk
+from grok_agent.collect import (
+    AGENT,
+    MSK,
+    TOOLS,
+    collect,
+    file_stamp,
+    fmt_period,
+    google_news,
+    parse_msk,
+    persons_brief,
+    topics_brief,
+)
 from grok_agent.prompt import SYSTEM_PROMPT, user_task
 from grok_agent.xai_client import chat, make_client, model_name
 
 RUNS = AGENT / "output" / "runs"
 WORK = AGENT / "output" / "work"
-MAX_READS = 12
-MAX_STEPS = 8
-PREVIEW = 30
+MAX_READS = 24
+MAX_STEPS = 16
+PREVIEW = 40
 
 TOOLS_SCHEMA = [
     {
@@ -28,7 +39,10 @@ TOOLS_SCHEMA = [
         "function": {
             "name": "get_candidates",
             "description": "Кандидаты, собранные скриптами за период. Это ещё не отбор по правилам.",
-            "parameters": {"type": "object", "properties": {}, "additionalProperties": False},
+            "parameters": {
+                "type": "object",
+                "properties": {"offset": {"type": "integer", "description": "С какой карточки продолжить. Первый вызов — 0."}},
+            },
         },
     },
     {
@@ -40,6 +54,18 @@ TOOLS_SCHEMA = [
                 "type": "object",
                 "properties": {"url": {"type": "string"}},
                 "required": ["url"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "find_original",
+            "description": "Поиск первоисточника в Google News. Только для пересказа или закрытого текста.",
+            "parameters": {
+                "type": "object",
+                "properties": {"query": {"type": "string", "description": "Заголовок материала"}},
+                "required": ["query"],
             },
         },
     },
@@ -135,12 +161,16 @@ def _dispatch(name: str, raw_args: str, ctx: dict) -> dict:
     except json.JSONDecodeError:
         return {"error": "аргументы инструмента не разобраны"}
     if name == "get_candidates":
-        items = ctx["candidates"][:PREVIEW]
+        offset = int(args.get("offset") or 0)
+        items = ctx["candidates"][offset:offset + PREVIEW]
+        nxt = offset + len(items)
         return {
             "shown": len(items),
+            "offset": offset,
+            "next_offset": nxt if nxt < len(ctx["candidates"]) else None,
             "total": len(ctx["candidates"]),
-            "note": "Показаны первые карточки: сначала совпадения по словам об Украине.",
-            "candidates": [_public_candidate(item, i) for i, item in enumerate(items, 1)],
+            "note": "Все кандидаты периода, без отсева по заголовку. Листай next_offset, пока он не null.",
+            "candidates": [_public_candidate(item, i) for i, item in enumerate(items, offset + 1)],
         }
     if name == "read_article":
         ctx["reads"] += 1
@@ -150,6 +180,15 @@ def _dispatch(name: str, raw_args: str, ctx: dict) -> dict:
         if not url:
             return {"error": "нужен url"}
         return _read_article(url, ctx["candidates"], ctx["art_dir"])
+    if name == "find_original":
+        query = (args.get("query") or "").strip()
+        if not query:
+            return {"error": "нужен заголовок"}
+        try:
+            hits = google_news(query)
+        except Exception as exc:
+            return {"error": "Google News не ответил", "detail": str(exc)[:160]}
+        return {"query": query, "hits": hits}
     if name == "submit_review":
         ctx["submitted"] = {
             "markdown": args.get("markdown") or "",
@@ -228,9 +267,10 @@ def run_review(
         "submitted": None,
         "art_dir": work / "art",
     }
+    reference = persons_brief() + "\n\n" + topics_brief()
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
-        {"role": "user", "content": user_task(fmt_period(start, end), len(candidates))},
+        {"role": "user", "content": user_task(fmt_period(start, end), len(candidates), reference)},
     ]
     if complete is None:
         client = make_client()

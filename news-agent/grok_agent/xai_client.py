@@ -45,20 +45,22 @@ def make_client() -> OpenAI:
     return OpenAI(api_key=key, base_url=BASE_URL)
 
 
-def chat(client: OpenAI, messages: list, tools: list, *, max_tokens: int = 16000):
+def chat(client: OpenAI, messages: list, tools: list | None = None, *, max_tokens: int = 16000):
     """Один запрос. На 429 или короткий обрыв сервера — одна повторная попытка."""
     delay = 2.0
     last_error = None
+    kwargs = {
+        "model": model_name(),
+        "messages": messages,
+        "temperature": 0.2,
+        "max_tokens": max_tokens,
+    }
+    if tools:
+        kwargs["tools"] = tools
+        kwargs["tool_choice"] = "auto"
     for attempt in range(2):
         try:
-            return client.chat.completions.create(
-                model=model_name(),
-                messages=messages,
-                tools=tools,
-                tool_choice="auto",
-                temperature=0.2,
-                max_tokens=max_tokens,
-            )
+            return client.chat.completions.create(**kwargs)
         except RateLimitError as exc:
             last_error = exc
         except APIStatusError as exc:
